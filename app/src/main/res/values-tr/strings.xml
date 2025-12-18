@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone Cleaner ・Storage Cleaner</string>
+    <string name="unnecessary_data">Gereksiz veri</string>
+    <string name="hidden_caches">Gizli önbellek</string>
+    <string name="files_to_review">İncelenecek dosyalar</string>
+    <string name="deep_clean">Derin Temizlik</string>
+    <string name="force_stop">Zorla Durdur</string>
+    <string name="uninstall">Kaldır</string>
+    <string name="sleep_mood">Uyku Modu</string>
+    <string name="quick_clean">Hızlı Temizlik</string>
+    <string name="clean_guide">Temizlik Rehberi</string>
+    <string name="how_to_manually_cleanup">Manuel olarak nasıl temizlenir</string>
+    <string name="file_manager">Dosya Yöneticisi</string>
+    <string name="manage_your_files">Dosyalarınızı yönetin</string>
+    <string name="app_manager">Uygulama Yöneticisi</string>
+    <string name="remove_unused_apps">Kullanılmayan uygulamaları kaldır</string>
+    <string name="whatsapp_cleaner">WhatsApp Temizleyici</string>
+    <string name="quick_whatsapp_clean">WhatsApp Hızlı Temizleme</string>
+    <string name="unused_apps">Kullanılmayan uygulamalar</string>
+    <string name="clean_now">Şimdi Temizle</string>
+    <string name="large_files">Büyük Dosyalar</string>
+    <string name="similar_images">Benzer Görseller</string>
+    <string name="duplicate_images">Yinelenen Görseller</string>
+    <string name="free_up_to">Boşaltılacak alan</string>
+    <string name="recommended">Önerilen</string>
+    <string name="home">Ana Sayfa</string>
+    <string name="tools">Araçlar</string>
+    <string name="settings">Ayarlar</string>
+    <string name="phone_cleaner">Telefon Temizleyici ・ Depolama Temizliği</string>
+
+    <string name="splash_description">Telefon Temizleyici ・ Depolama Temizliğine hoş geldiniz!\nDeneyiminizi geliştirmek ve alan açmak için uygulama, yüklü uygulamalara erişerek akıllı öneriler sunar ve cihazınızın performansını optimize eder.</string>
+
+    <string name="terms_privacy_text">"Başlat" düğmesine basarak hizmet şartlarımızı ve gizlilik politikamızı okuduğunuzu onaylarsınız.</string>
+
+    <string name="used_by_apps">Uygulamalar tarafından kullanıldı</string>
+    <string name="storage_used">Kullanılan depolama</string>
+    <string name="installed">Yüklendi</string>
+    <string name="system">Sistem</string>
+    <string name="drainers">En çok kullanan uygulamalar</string>
+    <string name="storage">Depolama</string>
+    <string name="data">Veri</string>
+    <string name="key_usage">Ana kullanım</string>
+    <string name="last_7_days">Son 7 gün</string>
+    <string name="last_24_hours">Son 24 saat</string>
+    <string name="enum_times_opened">Açılma sayısı</string>
+    <string name="enum_screen_time">Ekran süresi</string>
+    <string name="analyzing_apps">Uygulamalar analiz ediliyor…</string>
+
+    <string name="terms_of_service">Hizmet Şartları</string>
+    <string name="privacy_policy">Gizlilik Politikası</string>
+    <string name="get_started">Başla</string>
+    <string name="languages">Diller</string>
+    <string name="continue_text">Devam Et</string>
+
+    <string name="onboarding_title_1">Alan Açın</string>
+    <string name="onboarding_title_2">Hızlı Sonuçlar</string>
+    <string name="onboarding_title_3">Akıllı Sıkıştırıcı</string>
+    <string name="onboarding_title_4">Hızlı Performans Testi</string>
+
+    <string name="onboarding_main_text_1">+40%</string>
+    <string name="onboarding_main_text_2">8 Saat</string>
+    <string name="onboarding_main_text_3">60%</string>
+    <string name="onboarding_main_text_4">40%</string>
+
+    <string name="onboarding_description_1">Alanınızı artırın ve daha fazla içerik keyfi yaşayın</string>
+    <string name="onboarding_description_2">Temizlikte zaman kazanın ve telefonunuzu daha verimli kullanın</string>
+    <string name="onboarding_description_3">Daha fazla fotoğraf, video ve uygulamayı endişelenmeden saklayın</string>
+    <string name="onboarding_description_4">Tek dokunuşla gerçek internet hızınızı öğrenin</string>
+
+    <string name="permissions_missing">3 izin eksik</string>
+    <string name="permission_description">İzin verirseniz, uygulama depolama yönetimine yardımcı olur ve telefonunuzu hızlandırır.</string>
+
+    <string name="all_files_access">Tüm dosyalara erişim</string>
+    <string name="usage_access">Kullanım erişimi</string>
+    <string name="notifications">Bildirimler</string>
+
+    <string name="subscribe_now">Şimdi Abone Ol</string>
+    <string name="close">Kapat</string>
+
+    <string name="videos">Videolar</string>
+    <string name="images">Görseller</string>
+    <string name="audio">Sesler</string>
+    <string name="documents">Belgeler</string>
+    <string name="total_used">Toplam Kullanım</string>
+
+    <string name="no_junk_data_found">Gereksiz veri bulunamadı</string>
+    <string name="file_type">Dosya türü</string>
+    <string name="filter_by">Filtrele</string>
+    <string name="folders">Klasörler</string>
+    <string name="sort_by">Sırala</string>
+    <string name="show_only">Sadece göster</string>
+    <string name="select_all">Tümünü seç</string>
+    <string name="delete_selected">Seçilenleri sil</string>
+    <string name="reset">Sıfırla</string>
+    <string name="apply">Uygula</string>
+    <string name="analyzing_media">Medya analiz ediliyor…</string>
+
+    <string name="empty_folders">Boş klasörler</string>
+    <string name="photo_compressor">Fotoğraf Sıkıştırıcı</string>
+    <string name="compress_selected">Seçilenleri sıkıştır</string>
+
+    <string name="high">Yüksek</string>
+    <string name="medium">Orta</string>
+    <string name="low">Düşük</string>
+
+    <string name="string_quick_scan_patent_details">%1$s/%2$s - %3$d/%4$d öğe</string>
+
+    <string name="string_hidden_caches">Gizli önbellek</string>
+    <string name="string_visible_caches">Görünen önbellek</string>
+
+    <string name="temp_files">Geçici dosyalar</string>
+    <string name="thumbnails">Küçük resimler</string>
+    <string name="Key_cache">Önbellek</string>
+    <string name="installed_apks">Yüklü APK’ler</string>
+    <string name="Key_trash">Çöp</string>
+    <string name="downloads">İndirilenler</string>
+    <string name="large_old_files">Büyük ve eski dosyalar</string>
+    <string name="finish_cleaning">Temizlik tamamlandı</string>
+    <string name="selected">Seçildi</string>
+    <string name="need_to_review">İnceleme gerekli</string>
+
+    <string name="allow_permission">İzin ver</string>
+    <string name="press_back_again_to_exit">Çıkmak için tekrar geri basın</string>
+
+    <string name="loading_installed_apps">Yüklü uygulamalar yükleniyor…</string>
+    <string name="analyzing_usage">Uygulama kullanımı analiz ediliyor…</string>
+    <string name="preparing_insights">Bilgiler hazırlanıyor…</string>
+    <string name="loading_charts">Grafikler yükleniyor…</string>
+    <string name="almost_done">Neredeyse tamam…</string>
+
+    <string name="speed_test">Hız Testi</string>
+    <string name="run">Çalıştır…</string>
+    <string name="selecting_best_server">En iyi sunucu seçiliyor</string>
+    <string name="no_connect">İnternet bağlantısı yok, etkinleştirin ve tekrar deneyin</string>
+
+    <string name="ping">Ping</string>
+    <string name="download">İndir</string>
+    <string name="upload">Yükle</string>
+    <string name="restart">Yeniden başlat</string>
+
+    <string name="sleep_mode">Uyku Modu</string>
+    <string name="whatsapp_manager">WhatsApp Yöneticisi</string>
+
+    <string name="make_space_for_what_you_love">Sevdikleriniz için alan açın</string>
+
+    <string name="deep_clean_helps_you_safely_find_and_delete_hidden_cache_files_so_your_device_stays_light_and_fast">
+Derin Temizlik, gizli önbellek dosyalarını güvenli bir şekilde bulup silmenize yardımcı olur, böylece cihazınız hafif ve hızlı kalır.
+</string>
+
+    <string name="see_scan_result">Taramayı Gör</string>
+    <string name="unused_files">Kullanılmayan dosyalar</string>
+    <string name="clean_selected">Seçilenleri temizle</string>
+
+    <string name="cleaning_data">Veriler temizleniyor…</string>
+    <string name="error_data">Dosyalar yüklenirken hata oluştu. Tekrar deneyin.</string>
+    <string name="no_unused_file">Kullanılmayan dosya yok</string>
+    <string name="loading_data">Veriler yükleniyor…</string>
+
+    <string name="jitter">Jitter</string>
+    <string name="provider">Sağlayıcı</string>
+    <string name="server">Sunucu</string>
+
+    <string name="clean_like_a_pro_lifetime_access">Profesyonel gibi temizle: Ömür Boyu Erişim</string>
+
+    <string name="get_lifetime_access_for_a_one_time_fee_and_nsave_in_the_long_run">Tek seferlik ücretle ömür boyu erişim kazanın ve uzun vadede tasarruf edin</string>
+
+    <string name="lifetime">Ömür Boyu</string>
+
+    <string name="unlock_forever_pay_once_includes_all_features">Kalıcı olarak aç, tek ödeme ile tüm özellikler dahil</string>
+
+    <string name="limited_offer_90_off">Sınırlı Teklif — %90 İndirim</string>
+
+    <string name="subscription_will_auto_renew_cancel_anytime">Abonelik otomatik yenilenir. İstediğiniz zaman iptal edebilirsiniz.</string>
+
+    <string name="rs_399_00">₺399,00</string>
+
+    <string name="enable_notifications">Bildirimleri etkinleştir</string>
+    <string name="clear_all_notifications">Tüm bildirimleri temizle</string>
+    <string name="setting">Ayar</string>
+
+    <string name="sleep_mode_helps_you_focus_by_pausing_multiple_apps_at_once_it_temporarily_stops_background_activity_and_notifications_until_you_reopen_those_apps_please_note_that_some_important_alerts_may_be_missed_during_this_time">
+Uyku Modu, birden fazla uygulamayı durdurarak odaklanmanıza yardımcı olur. Arka plan etkinliklerini ve bildirimleri, uygulamaları tekrar açana kadar geçici olarak durdurur. Bu süre zarfında bazı önemli bildirimler kaçabilir.
+</string>
+
+    <string name="see_stoppable_apps">Durdurulabilir uygulamaları gör</string>
+
+    <string name="click_on_button_to_check_internet_speed">İnternet hızını kontrol etmek için düğmeye tıklayın</string>
+
+    <string name="unlock_even_more_cleaning_power">Daha fazla temizlik gücünü aç!</string>
+
+    <string name="take_your_cleaning_to_the_next_level">Temizliği bir üst seviyeye taşı</string>
+
+    <string name="remove_ads">Reklamları Kaldır</string>
+    <string name="continue_with_free_version">Ücretsiz sürümle devam et</string>
+
+    <string name="by_subscribing_you_agree_to_our_terms_of_service_and_privacy_policy">Abone olarak hizmet şartlarımızı ve gizlilik politikamızı kabul etmiş olursunuz</string>
+
+    <string name="yearly_plan">Yıllık Plan</string>
+    <string name="monthly_plan">Aylık Plan</string>
+
+    <string name="space_setting">Alan Ayarı</string>
+
+    <string name="unlock_premium_access_nfor_free">Premium erişimi ücretsiz aç!</string>
+
+    <string name="watch_an_ad_go_premium_enjoy_all_nfeatures_free_for_the_next_24_hours">Bir reklam izleyin ve Premium kazanın! Önümüzdeki 24 saat boyunca tüm özellikleri ücretsiz kullanın.</string>
+
+    <string name="watch_ad_amp_unlock"><![CDATA[Reklam izleyin ve açın]]></string>
+
+    <string name="_6_gb_total_used">Toplam 6 GB kullanıldı</string>
+
+    <string name="no_files_found">Dosya bulunamadı</string>
+    <string name="free_up_space">Alan aç</string>
+    <string name="no_unused_files_found">Kullanılmayan dosya bulunamadı</string>
+    <string name="app_manage">Uygulama Yöneticisi</string>
+    <string name="app_dairy">Uygulama Günlüğü</string>
+    <string name="app_usage">Uygulama Kullanımı</string>
+    <string name="app_notification">Bildirim Temizleyici</string>
+    <string name="similar_photos">Benzer Fotoğraflar</string>
+    <string name="big_file">Büyük Dosya Temizleyici</string>
+    <string name="empty_folder">Boş Klasör Temizleyici</string>
+    <string name="screenshot_cleaner">Ekran Görüntüsü Temizleyici</string>
+    <string name="life_time">Ömür Boyu Erişim</string>
+    <string name="go_premium">Premium a Geçin</string>
+    <string name="notificationss">Bildirim</string>
+    <string name="rate_us">Bizi Değerlendirin</string>
+    <string name="share">Paylaş</string>
+    <string name="click_btn">İnternet Hızını Kontrol Etmek İçin Düğmeye Tıklayın</string>
+    <string name="test_comp">Test Tamamlandı - Tekrar test etmek için dokunun</string>
+    <string name="selecting_server">En iyi sunucu seçiliyor</string>
+    <string name="selected_Server">Sunucu seçildi - Test başlatılıyor...</string>
+    <string name="testing_ping">Ping Testi Yapılıyor</string>
+    <string name="testing_down">İndirme Testi Yapılıyor</string>
+    <string name="testing_upload">Yükleme Testi Yapılıyor</string>
+    <string name="no_connection">Bağlantı Yok</string>
+    <string name="whats_videos">WhatsApp Videoları</string>
+    <string name="whats_audios">WhatsApp Sesleri</string>
+    <string name="whats_image">WhatsApp Görüntüleri</string>
+    <string name="whats_doc">WhatsApp Belgeleri</string>
+    <string name="no_whatsapp">Üzgünüz, WhatsApp verisi mevcut değil</string>
+</resources>

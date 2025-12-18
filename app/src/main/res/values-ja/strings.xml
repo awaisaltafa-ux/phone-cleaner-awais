@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone Cleaner ・Storage Cleaner</string>
+    <string name="unnecessary_data">不要なデータ</string>
+    <string name="hidden_caches">隠しキャッシュ</string>
+    <string name="files_to_review">確認するファイル</string>
+    <string name="deep_clean">ディープクリーン</string>
+    <string name="force_stop">強制停止</string>
+    <string name="uninstall">アンインストール</string>
+    <string name="sleep_mood">スリープモード</string>
+    <string name="quick_clean">クイッククリーニング</string>
+    <string name="clean_guide">クリーニングガイド</string>
+    <string name="how_to_manually_cleanup">手動でクリーニングする方法</string>
+    <string name="file_manager">ファイルマネージャー</string>
+    <string name="manage_your_files">ファイルを管理</string>
+    <string name="app_manager">アプリマネージャー</string>
+    <string name="remove_unused_apps">未使用のアプリを削除</string>
+    <string name="whatsapp_cleaner">WhatsAppクリーナー</string>
+    <string name="quick_whatsapp_clean">WhatsAppクイッククリーニング</string>
+    <string name="unused_apps">未使用のアプリ</string>
+    <string name="clean_now">今すぐクリーニング</string>
+    <string name="large_files">大きなファイル</string>
+    <string name="similar_images">類似画像</string>
+    <string name="duplicate_images">重複画像</string>
+    <string name="free_up_to">最大解放</string>
+    <string name="recommended">推奨</string>
+    <string name="home">ホーム</string>
+    <string name="tools">ツール</string>
+    <string name="settings">設定</string>
+    <string name="phone_cleaner">Phone Cleaner ・ストレージクリーニング</string>
+
+    <string name="splash_description">Phone Cleaner ・ストレージクリーニングへようこそ！\n体験をカスタマイズし、スペースを解放するために、アプリはインストール済みアプリにアクセスしてスマートな提案を行い、デバイスのパフォーマンスを最適化します。</string>
+
+    <string name="terms_privacy_text">「開始」を押すことで、利用規約とプライバシーポリシーを読んだことを確認します。</string>
+
+    <string name="used_by_apps">アプリによる使用</string>
+    <string name="storage_used">使用済みストレージ</string>
+    <string name="installed">インストール済み</string>
+    <string name="system">システム</string>
+    <string name="drainers">消費量の多いアプリ</string>
+    <string name="storage">ストレージ</string>
+    <string name="data">データ</string>
+    <string name="key_usage">主要使用</string>
+    <string name="last_7_days">過去7日間</string>
+    <string name="last_24_hours">過去24時間</string>
+    <string name="enum_times_opened">開いた回数</string>
+    <string name="enum_screen_time">スクリーンタイム</string>
+    <string name="analyzing_apps">アプリを分析中…</string>
+
+    <string name="terms_of_service">利用規約</string>
+    <string name="privacy_policy">プライバシーポリシー</string>
+    <string name="get_started">開始</string>
+    <string name="languages">言語</string>
+    <string name="continue_text">続行</string>
+
+    <string name="onboarding_title_1">スペースを解放</string>
+    <string name="onboarding_title_2">高速結果</string>
+    <string name="onboarding_title_3">スマート圧縮</string>
+    <string name="onboarding_title_4">高速パフォーマンステスト</string>
+
+    <string name="onboarding_main_text_1">+40%</string>
+    <string name="onboarding_main_text_2">8時間</string>
+    <string name="onboarding_main_text_3">60%</string>
+    <string name="onboarding_main_text_4">40%</string>
+
+    <string name="onboarding_description_1">スペースを増やして、より多くのコンテンツを楽しむ</string>
+    <string name="onboarding_description_2">クリーニングの時間を節約して、電話をより有効活用</string>
+    <string name="onboarding_description_3">より多くの写真、動画、アプリを安心して保持</string>
+    <string name="onboarding_description_4">タップひとつで実際のインターネット速度を確認</string>
+
+    <string name="permissions_missing">3つの権限が不足しています</string>
+    <string name="permission_description">アクセスを許可すると、アプリはストレージ管理とデバイスの高速化をサポートします。</string>
+
+    <string name="all_files_access">全ファイルアクセス</string>
+    <string name="usage_access">使用状況アクセス</string>
+    <string name="notifications">通知</string>
+
+    <string name="subscribe_now">今すぐ購読</string>
+    <string name="close">閉じる</string>
+
+    <string name="videos">動画</string>
+    <string name="images">画像</string>
+    <string name="audio">音声</string>
+    <string name="documents">ドキュメント</string>
+    <string name="total_used">合計使用量</string>
+
+    <string name="no_junk_data_found">不要なデータは見つかりませんでした</string>
+    <string name="file_type">ファイルタイプ</string>
+    <string name="filter_by">フィルター</string>
+    <string name="folders">フォルダー</string>
+    <string name="sort_by">並び替え</string>
+    <string name="show_only">表示のみ</string>
+    <string name="select_all">すべて選択</string>
+    <string name="delete_selected">選択を削除</string>
+    <string name="reset">リセット</string>
+    <string name="apply">適用</string>
+    <string name="analyzing_media">メディアを分析中…</string>
+
+    <string name="empty_folders">空のフォルダー</string>
+    <string name="photo_compressor">写真圧縮</string>
+    <string name="compress_selected">選択を圧縮</string>
+
+    <string name="high">高</string>
+    <string name="medium">中</string>
+    <string name="low">低</string>
+
+    <string name="string_quick_scan_patent_details">%1$s/%2$s - %3$d/%4$d アイテム</string>
+
+    <string name="string_hidden_caches">隠しキャッシュ</string>
+    <string name="string_visible_caches">表示キャッシュ</string>
+
+    <string name="temp_files">一時ファイル</string>
+    <string name="thumbnails">サムネイル</string>
+    <string name="Key_cache">キャッシュ</string>
+    <string name="installed_apks">インストール済みAPK</string>
+    <string name="Key_trash">ゴミ箱</string>
+    <string name="downloads">ダウンロード</string>
+    <string name="large_old_files">大きく古いファイル</string>
+    <string name="finish_cleaning">クリーニング完了</string>
+    <string name="selected">選択済み</string>
+    <string name="need_to_review">確認必要</string>
+
+    <string name="allow_permission">許可を与える</string>
+    <string name="press_back_again_to_exit">終了するにはもう一度戻るを押す</string>
+
+    <string name="loading_installed_apps">インストール済みアプリを読み込み中…</string>
+    <string name="analyzing_usage">アプリ使用状況を分析中…</string>
+    <string name="preparing_insights">インサイトを準備中…</string>
+    <string name="loading_charts">チャートを読み込み中…</string>
+    <string name="almost_done">ほぼ完了…</string>
+
+    <string name="speed_test">スピードテスト</string>
+    <string name="run">実行…</string>
+    <string name="selecting_best_server">最適なサーバーを選択中</string>
+    <string name="no_connect">インターネットに接続されていません。有効にして再試行してください</string>
+
+    <string name="ping">ピング</string>
+    <string name="download">ダウンロード</string>
+    <string name="upload">アップロード</string>
+    <string name="restart">再起動</string>
+
+    <string name="sleep_mode">スリープモード</string>
+    <string name="whatsapp_manager">WhatsAppマネージャー</string>
+
+    <string name="make_space_for_what_you_love">好きなもののためにスペースを作る</string>
+
+    <string name="deep_clean_helps_you_safely_find_and_delete_hidden_cache_files_so_your_device_stays_light_and_fast">
+ディープクリーンは、隠しキャッシュファイルを安全に検出・削除し、デバイスを軽快かつ高速に保ちます。
+</string>
+
+    <string name="see_scan_result">スキャン結果を見る</string>
+    <string name="unused_files">未使用ファイル</string>
+    <string name="clean_selected">選択をクリーニング</string>
+
+    <string name="cleaning_data">データをクリーニング中…</string>
+    <string name="error_data">ファイルの読み込みエラー。再試行してください。</string>
+    <string name="no_unused_file">未使用ファイルはありません</string>
+    <string name="loading_data">データを読み込み中…</string>
+
+    <string name="jitter">ジッター</string>
+    <string name="provider">プロバイダー</string>
+    <string name="server">サーバー</string>
+
+    <string name="clean_like_a_pro_lifetime_access">プロのようにクリーニング：生涯アクセス</string>
+
+    <string name="get_lifetime_access_for_a_one_time_fee_and_nsave_in_the_long_run">一度の支払いで生涯アクセスを取得し、長期的に節約</string>
+
+    <string name="lifetime">生涯</string>
+
+    <string name="unlock_forever_pay_once_includes_all_features">永久にアンロック、一度の支払いで全機能利用可能</string>
+
+    <string name="limited_offer_90_off">期間限定オファー -90%</string>
+
+    <string name="subscription_will_auto_renew_cancel_anytime">サブスクリプションは自動更新されます。いつでもキャンセル可能です。</string>
+
+    <string name="rs_399_00">￥399</string>
+
+    <string name="enable_notifications">通知を有効にする</string>
+    <string name="clear_all_notifications">すべての通知を消去</string>
+    <string name="setting">設定</string>
+
+    <string name="sleep_mode_helps_you_focus_by_pausing_multiple_apps_at_once_it_temporarily_stops_background_activity_and_notifications_until_you_reopen_those_apps_please_note_that_some_important_alerts_may_be_missed_during_this_time">
+スリープモードでは、複数のアプリを一時停止して集中力を高めます。バックグラウンド活動や通知はアプリを再度開くまで一時停止されます。重要な通知が見逃される場合があります。
+</string>
+
+    <string name="see_stoppable_apps">停止可能なアプリを見る</string>
+
+    <string name="click_on_button_to_check_internet_speed">ボタンを押してインターネット速度を確認</string>
+
+    <string name="unlock_even_more_cleaning_power">さらに強力なクリーニング機能をアンロック！</string>
+
+    <string name="take_your_cleaning_to_the_next_level">クリーニングを次のレベルへ</string>
+
+    <string name="remove_ads">広告を削除</string>
+    <string name="continue_with_free_version">無料版を続ける</string>
+
+    <string name="by_subscribing_you_agree_to_our_terms_of_service_and_privacy_policy">購読すると、利用規約とプライバシーポリシーに同意したことになります</string>
+
+    <string name="yearly_plan">年間プラン</string>
+    <string name="monthly_plan">月額プラン</string>
+
+    <string name="space_setting">スペース設定</string>
+
+    <string name="unlock_premium_access_nfor_free">プレミアムアクセスを無料でアンロック！</string>
+
+    <string name="watch_an_ad_go_premium_enjoy_all_nfeatures_free_for_the_next_24_hours">広告を見てプレミアムに！次の24時間、全機能を無料で利用可能。</string>
+
+    <string name="watch_ad_amp_unlock"><![CDATA[広告を見てアンロック]]></string>
+
+    <string name="_6_gb_total_used">合計6GB使用</string>
+
+    <string name="no_files_found">ファイルが見つかりません</string>
+    <string name="free_up_space">スペースを解放</string>
+    <string name="no_unused_files_found">未使用のファイルは見つかりません</string>
+    <string name="app_manage">アプリマネージャー</string>
+    <string name="app_dairy">アプリダイアリー</string>
+    <string name="app_usage">アプリ使用状況</string>
+    <string name="app_notification">通知クリーナー</string>
+    <string name="similar_photos">類似写真</string>
+    <string name="big_file">大容量ファイルクリーナー</string>
+    <string name="empty_folder">空のフォルダクリーナー</string>
+    <string name="screenshot_cleaner">スクリーンショットクリーナー</string>
+    <string name="life_time">生涯アクセス</string>
+    <string name="go_premium">プレミアムへ</string>
+    <string name="notificationss">通知</string>
+    <string name="rate_us">評価</string>
+    <string name="share">共有</string>
+    <string name="click_btn">ボタンをクリックしてインターネット速度を確認してください</string>
+    <string name="test_comp">テスト完了 - 再度テストするにはタップしてください</string>
+    <string name="selecting_server">最適なサーバーを選択しています</string>
+    <string name="selected_Server">選択されたサーバー - テストを開始しています...</string>
+    <string name="testing_ping">pingテスト中</string>
+    <string name="testing_down">ダウンロードテスト中</string>
+    <string name="testing_upload">アップロードテスト中</string>
+    <string name="no_connection">接続なし</string>
+    <string name="whats_videos">WhatsApp動画</string>
+    <string name="whats_audios">WhatsApp音声</string>
+    <string name="whats_image">WhatsApp画像</string>
+    <string name="whats_doc">WhatsAppドキュメント</string>
+    <string name="no_whatsapp">申し訳ございません。WhatsAppデータが存在しません</string>
+</resources>

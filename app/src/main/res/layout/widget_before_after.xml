@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background Image (Before) -->
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/background_image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Medium" />
+
+
+    <!-- Target FrameLayout - Controls foreground image clipping -->
+    <com.example.phonecleaner.ui.widgets.ClipFrameLayout
+        android:id="@+id/target"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- Foreground Image (After) - Full size, clipped by parent -->
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/foreground_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Medium" />
+    </com.example.phonecleaner.ui.widgets.ClipFrameLayout>
+
+
+    <!-- Slider Bar (vertical line) -->
+    <View
+        android:id="@+id/slider_bar"
+        android:layout_width="2dp"
+        android:layout_height="0dp"
+        android:background="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="@+id/target"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Slider Icon/Button -->
+    <androidx.constraintlayout.utils.widget.ImageFilterView
+        android:id="@+id/slider_image"
+        android:layout_width="@dimen/_50sdp"
+        android:padding="@dimen/_8sdp"
+        android:layout_height="@dimen/_50sdp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/ic_before_and_after"
+        app:layout_constraintBottom_toBottomOf="@+id/guideline"
+        app:layout_constraintEnd_toEndOf="@id/slider_bar"
+        app:layout_constraintStart_toStartOf="@+id/slider_bar"
+        app:layout_constraintTop_toTopOf="@+id/guideline" />
+
+    <!-- SeekBar (invisible, for touch handling) -->
+    <SeekBar
+        android:id="@+id/sbImageSeek"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#00ffffff"
+        android:max="1000"
+        android:paddingStart="0dp"
+        android:paddingEnd="0dp"
+        android:progress="800"
+        android:progressDrawable="@android:color/transparent"
+        android:splitTrack="false"
+        android:thumb="@android:color/transparent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Guideline for slider positioning -->
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.5" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

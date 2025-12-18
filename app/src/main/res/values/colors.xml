@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black_second">#252525</color>
+
+    <color name="blue">#1B8DE3</color>
+    <color name="red">#D32F2F</color>
+    <color name="pink">#DD417D</color>
+    <color name="orange">#DD9C2F</color>
+    <color name="light_blue">#E3EEF7</color>
+
+    <color name="light_gray">#F8F8F8</color>
+    <color name="medium_gray">#7E7B82</color>
+    <color name="dark_gray">#48454E</color>
+
+    <!-- Language Screen Colors -->
+    <color name="primary_blue">#2196F3</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="background_light">#F5F5F5</color>
+    
+    <!-- Additional colors for Similar Images feature -->
+    <color name="blue_500">#2196F3</color>
+    <color name="grey_100">#F5F5F5</color>
+    <color name="grey_200">#EEEEEE</color>
+    <color name="grey_400">#BDBDBD</color>
+    <color name="grey_600">#757575</color>
+    
+    <!-- Photo Compression Colors -->
+    <color name="black_80">#80000000</color>
+    <color name="blue_50">#502196F3</color>
+
+</resources>

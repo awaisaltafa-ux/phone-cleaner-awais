@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Internal storage: /data/data/your.package/files/ -->
+    <files-path
+        name="files"
+        path="." />
+
+    <!-- External private storage: Android/data/your.package/files/ -->
+    <external-files-path
+        name="external_files"
+        path="." />
+
+    <!-- Public Downloads, DCIM, Movies, etc. -->
+    <external-path
+        name="external"
+        path="." />
+    <!-- Cache files -->
+    <cache-path
+        name="cache"
+        path="." />
+    <!-- Internal storage -->
+    <files-path
+        name="internal_files"
+        path="." />
+    <!-- Specifically for common media folders -->
+    <external-path
+        name="downloads"
+        path="Download/" />
+    <external-path
+        name="dcim"
+        path="DCIM/" />
+    <external-path
+        name="movies"
+        path="Movies/" />
+    <external-path
+        name="pictures"
+        path="Pictures/" />
+</paths>

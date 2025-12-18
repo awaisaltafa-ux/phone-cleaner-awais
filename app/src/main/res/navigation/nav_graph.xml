@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.phonecleaner.ui.fragments.splash_screen.SplashFragment"
+        android:label="fragment_splash"
+        tools:layout="@layout/fragment_splash" />
+    <fragment
+        android:id="@+id/languageFragment"
+        android:name="com.example.phonecleaner.ui.fragments.language_screen.LanguageFragment"
+        android:label="fragment_language"
+        tools:layout="@layout/fragment_language" />
+    <fragment
+        android:id="@+id/onBoardingFragment"
+        android:name="com.example.phonecleaner.ui.fragments.on_boarding_screen.OnBoardingFragment"
+        android:label="fragment_on_boarding"
+        tools:layout="@layout/fragment_on_boarding" />
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.example.phonecleaner.ui.fragments.main_screen.MainFragment"
+        android:label="fragment_main"
+        tools:layout="@layout/fragment_main" />
+
+    <!-- Main app fragments with bottom navigation -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.phonecleaner.ui.fragments.home_screen.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/toolsFragment"
+        android:name="com.example.phonecleaner.ui.fragments.tools_screen.ToolsFragment"
+        android:label="Tools"
+        tools:layout="@layout/fragment_tools">
+        <action
+            android:id="@+id/action_toolsFragment_to_duplicateImagesFragment"
+            app:destination="@id/duplicateImagesFragment" />
+        <action
+            android:id="@+id/action_toolsFragment_to_similarImagesFragment"
+            app:destination="@id/similarImagesFragment" />
+        <action
+            android:id="@+id/action_toolsFragment_to_fileManagerListingFragment"
+            app:destination="@id/fileManagerListingFragment" />
+        <action
+            android:id="@+id/action_toolsFragment_to_emptyFolderFragment"
+            app:destination="@id/emptyFolderFragment" />
+        <action
+            android:id="@+id/action_toolsFragment_to_photoSelectionFragment"
+            app:destination="@id/photoSelectionFragment" />
+        <action
+            android:id="@+id/action_toolsFragment_to_appManagerListingFragment"
+            app:destination="@id/appManagerListingFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingFragment"
+        android:name="com.example.phonecleaner.ui.fragments.setting_screen.SettingFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_setting" />
+    <fragment
+        android:id="@+id/permissionFragment"
+        android:name="com.example.phonecleaner.ui.fragments.permisssion_screen.PermissionFragment"
+        android:label="fragment_permission"
+        tools:layout="@layout/fragment_permission" />
+    <fragment
+        android:id="@+id/subscriptionsFragment"
+        android:name="com.example.phonecleaner.ui.fragments.premium_screens.SubscriptionsFragment"
+        android:label="fragment_subscriptions"
+        tools:layout="@layout/fragment_subscriptions" />
+    <fragment
+        android:id="@+id/lifetimePremiumFragment"
+        android:name="com.example.phonecleaner.ui.fragments.premium_screens.LifetimePremiumFragment"
+        android:label="fragment_lifetime_premium"
+        tools:layout="@layout/fragment_lifetime_premium" />
+    <fragment
+        android:id="@+id/upgradeToProFragment"
+        android:name="com.example.phonecleaner.ui.fragments.premium_screens.UpgradeToProFragment"
+        android:label="fragment_upgrade_to_pro"
+        tools:layout="@layout/fragment_upgrade_to_pro" />
+    <fragment
+        android:id="@+id/appManagerFragment"
+        android:name="com.example.phonecleaner.ui.fragments.app_manager_screen.AppManagerFragment"
+        android:label="fragment_app_manager"
+        tools:layout="@layout/fragment_app_manager">
+        <action
+            android:id="@+id/action_appManagerFragment_to_appManagerListingFragment"
+            app:destination="@id/appManagerListingFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/appManagerListingFragment"
+        android:name="com.example.phonecleaner.ui.fragments.app_manager_screen.AppManagerListingFragment"
+        android:label="fragment_app_manager_listing"
+        tools:layout="@layout/fragment_app_manager_listing">
+        <argument
+            android:name="listingType"
+            android:defaultValue="times_opened"
+            app:argType="string" />
+        <argument
+            android:name="timeInterval"
+            android:defaultValue="weekly"
+            app:argType="string" />
+    </fragment>
+
+    <!-- File Manager Fragments -->
+    <fragment
+        android:id="@+id/fileManagerFragment"
+        android:name="com.example.phonecleaner.ui.fragments.file_manager_screen.FileManagerFragment"
+        android:label="File Manager"
+        tools:layout="@layout/fragment_file_manager">
+        <action
+            android:id="@+id/action_fileManagerFragment_to_fileManagerListingFragment"
+            app:destination="@id/fileManagerListingFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/fileManagerListingFragment"
+        android:name="com.example.phonecleaner.ui.fragments.file_manager_screen.FileManagerListingFragment"
+        android:label="File Manager Listing"
+        tools:layout="@layout/fragment_file_manager_listing">
+        <argument
+            android:name="fileType"
+            android:defaultValue="ALL_FILES"
+            app:argType="string" />
+        <argument
+            android:name="filterBy"
+            android:defaultValue="ALL"
+            app:argType="string" />
+        <argument
+            android:name="folderType"
+            android:defaultValue="ALL_FOLDER"
+            app:argType="string" />
+        <argument
+            android:name="sortBy"
+            android:defaultValue="SIZE"
+            app:argType="string" />
+        <argument
+            android:name="showOnly"
+            android:defaultValue="ALL"
+            app:argType="string" />
+
+    </fragment>
+
+    <!-- Clean Guide Fragments -->
+    <fragment
+        android:id="@+id/cleanguideFragment"
+        android:name="com.example.phonecleaner.core.cleanguide.CleanGuideFragment"
+        android:label="Clean Guide"
+        tools:layout="@layout/fragment_file_manager">
+        <action
+            android:id="@+id/action_fileManagerFragment_to_fileManagerListingFragment"
+            app:destination="@id/fileManagerListingFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/cleanguidelistingFragment"
+        android:name="com.example.phonecleaner.core.cleanguide.CleanGuideListFragment"
+        android:label="Clean Guide Listing"
+        tools:layout="@layout/fragment_file_manager_listing">
+        <argument
+            android:name="fileType"
+            android:defaultValue="ALL_FILES"
+            app:argType="string" />
+        <argument
+            android:name="filterBy"
+            android:defaultValue="ALL"
+            app:argType="string" />
+        <argument
+            android:name="folderType"
+            android:defaultValue="ALL_FOLDER"
+            app:argType="string" />
+        <argument
+            android:name="sortBy"
+            android:defaultValue="SIZE"
+            app:argType="string" />
+        <argument
+            android:name="showOnly"
+            android:defaultValue="ALL"
+            app:argType="string" />
+
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/duplicateImagesFragment"
+        android:name="com.example.phonecleaner.ui.fragments.duplicate_image_screen.DuplicateImagesFragment"
+        android:label="DuplicateImagesFragment"
+        tools:layout="@layout/fragment_duplicate_images" />
+
+    <fragment
+        android:id="@+id/similarImagesFragment"
+        android:name="com.example.phonecleaner.ui.fragments.similar_images_screen.SimilarImagesFragment"
+        android:label="Similar Images"
+        tools:layout="@layout/fragment_similar_images" />
+
+    <fragment
+        android:id="@+id/emptyFolderFragment"
+        android:name="com.example.phonecleaner.ui.fragments.empty_folder_screen.EmptyFolderFragment"
+        android:label="Empty Folders"
+        tools:layout="@layout/fragment_empty_folder" />
+
+    <!-- Photo Compression Fragments -->
+    <fragment
+        android:id="@+id/photoSelectionFragment"
+        android:name="com.example.phonecleaner.ui.fragments.photo_compression.PhotoSelectionFragment"
+        android:label="Photo Compressor"
+        tools:layout="@layout/fragment_photo_selection" />
+
+    <fragment
+        android:id="@+id/photoCompressionFragment"
+        android:name="com.example.phonecleaner.ui.fragments.photo_compression.PhotoCompressionFragment"
+        android:label="Photo Compressor"
+        tools:layout="@layout/fragment_photo_compression" />
+
+    <fragment
+        android:id="@+id/speedFragment"
+        android:name="com.example.phonecleaner.core.speedtest.SpeedFragment"
+        android:label="Speed Test"
+        tools:layout="@layout/fragment_speed" />
+
+
+    <fragment
+        android:id="@+id/quickCleanFragment"
+        android:name="com.example.phonecleaner.ui.fragments.quick_clean_screen.QuickCleanFragment"
+        android:label="fragment_quick_clean"
+        tools:layout="@layout/fragment_quick_clean" />
+
+    <fragment
+        android:id="@+id/unusedFileFragment"
+        android:name="com.example.phonecleaner.core.unusedfiles.UnusedFileFragment"
+        android:label="fragment_quick_clean"
+        tools:layout="@layout/fragment_unused_files" />
+
+
+    <fragment
+        android:id="@+id/deepCleanFragment"
+        android:name="com.example.phonecleaner.core.deepmode.DeepCleanFragment"
+        android:label="fragment_quick_clean"
+        tools:layout="@layout/fragment_deep" />
+
+    <fragment
+        android:id="@+id/sleepFragment"
+        android:name="com.example.phonecleaner.core.sleepmode.SleepFragment"
+        android:label="fragment_sleep"
+        tools:layout="@layout/fragment_sleep" />
+
+    <fragment
+        android:id="@+id/sleepModeFragment"
+        android:name="com.example.phonecleaner.core.sleepmode.SleepModeFragment"
+        android:label="fragment_sleep_mode"
+        tools:layout="@layout/fragment_sleep_mode" />
+
+
+    <fragment
+        android:id="@+id/whatsappCleanerFragment"
+        android:name="com.example.phonecleaner.core.whatsapp.WhatsAppCleanerFragment"
+        android:label="fragment_whatsapp_cleaner"
+        tools:layout="@layout/fragment_whatsapp_cleaner">
+        <action
+            android:id="@+id/action_whatsappCleanerFragment_to_whatsAppFilesFragment"
+            app:destination="@id/whatsAppFilesFragment"
+     />
+    </fragment>
+
+    <fragment
+        android:id="@+id/whatsAppFilesFragment"
+        android:name="com.example.phonecleaner.core.whatsapp.WhatsAppFilesFragment"
+        android:label="{categoryTitle}">
+
+        <argument
+            android:name="categoryTitle"
+            app:argType="string"
+            android:defaultValue="" />
+
+        <argument
+            android:name="filesList"
+            app:argType="com.example.phonecleaner.core.whatsapp.WhatsAppItem[]" />
+        <!-- Correct package + class name -->
+    </fragment>
+
+    <!-- NotifyFragment (app list) -->
+    <fragment
+        android:id="@+id/notifyFragment"
+        android:name="com.example.phonecleaner.core.notification.NotifyFragment"
+        android:label="Apps">
+
+        <!-- Action to go to NotifyListFragment -->
+        <action
+            android:id="@+id/action_notifyFragment_to_notifyListFragment"
+            app:destination="@id/notifyListFragment" />
+    </fragment>
+
+    <!-- NotifyListFragment (per-app notifications) -->
+    <fragment
+        android:id="@+id/notifyListFragment"
+        android:name="com.example.phonecleaner.core.notification.NotifyListFragment"
+        android:label="{appName}">
+        <argument
+            android:name="packageName"
+            app:argType="string" />
+        <argument
+            android:name="appName"
+            app:argType="string" />
+    </fragment>
+
+
+</navigation>

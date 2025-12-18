@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:paddingHorizontal="@dimen/_5sdp"
+    android:paddingVertical="@dimen/_12sdp">
+
+    <!-- App Icon -->
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/ivAppIcon"
+        android:layout_width="@dimen/_40sdp"
+        android:layout_height="@dimen/_40sdp"
+        android:background="@color/light_gray"
+        android:scaleType="centerCrop"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearance="@style/circleImageView"
+        tools:src="@drawable/ic_home_app_manager" />
+
+    <!-- App Name -->
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/tvAppName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_12sdp"
+        android:layout_marginEnd="@dimen/_8sdp"
+        android:ellipsize="end"
+        android:fontFamily="@font/roboto_medium"
+        android:maxLines="1"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/_14ssp"
+        app:layout_constraintBottom_toTopOf="@+id/tvAppMetric"
+        app:layout_constraintEnd_toStartOf="@+id/cbAppSelection"
+        app:layout_constraintStart_toEndOf="@+id/ivAppIcon"
+        app:layout_constraintTop_toTopOf="@+id/ivAppIcon"
+        tools:text="WhatsApp" />
+
+    <!-- App Metric (Times opened, Screen time, etc.) -->
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/tvAppMetric"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/_12sdp"
+        android:layout_marginTop="@dimen/_2sdp"
+        android:layout_marginEnd="@dimen/_8sdp"
+        android:ellipsize="end"
+        android:fontFamily="@font/roboto_regular"
+        android:maxLines="1"
+        android:textColor="@color/text_secondary"
+        android:textSize="@dimen/_12ssp"
+        app:layout_constraintBottom_toBottomOf="@+id/ivAppIcon"
+        app:layout_constraintEnd_toStartOf="@+id/cbAppSelection"
+        app:layout_constraintStart_toEndOf="@+id/ivAppIcon"
+        app:layout_constraintTop_toBottomOf="@+id/tvAppName"
+        tools:text="Opened 234 times" />
+
+    <!-- Selection Checkbox -->
+    <com.google.android.material.checkbox.MaterialCheckBox
+        android:id="@+id/cbAppSelection"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/_5sdp"
+        android:button="@drawable/checkbox_square_selector"
+        android:checked="true"
+        app:buttonTint="@null"
+        app:layout_constraintBottom_toBottomOf="@+id/ivAppIcon"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/ivAppIcon" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

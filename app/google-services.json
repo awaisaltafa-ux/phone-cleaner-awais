@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "743890842507",
+    "project_id": "phone-cleaner-storage-cl-196ea",
+    "storage_bucket": "phone-cleaner-storage-cl-196ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743890842507:android:10b32e93249b36e766358e",
+        "android_client_info": {
+          "package_name": "com.updatesoftware.softwareupdateforandroid.phoneupdate.updateallapps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoInANEDFbcwlJYGerhKPJBMyFKO7pFdU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

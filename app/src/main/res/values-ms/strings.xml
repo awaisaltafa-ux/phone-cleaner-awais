@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone Cleaner ・Storage Cleaner</string>
+    <string name="unnecessary_data">Data tidak diperlukan</string>
+    <string name="hidden_caches">Cache tersembunyi</string>
+    <string name="files_to_review">Fail untuk semakan</string>
+    <string name="deep_clean">Pembersihan Mendalam</string>
+    <string name="force_stop">Hentikan Paksa</string>
+    <string name="uninstall">Nyahpasang</string>
+    <string name="sleep_mood">Mod Tidur</string>
+    <string name="quick_clean">Pembersihan Pantas</string>
+    <string name="clean_guide">Panduan Pembersihan</string>
+    <string name="how_to_manually_cleanup">Cara membersihkan secara manual</string>
+    <string name="file_manager">Pengurus Fail</string>
+    <string name="manage_your_files">Urus fail anda</string>
+    <string name="app_manager">Pengurus Aplikasi</string>
+    <string name="remove_unused_apps">Buang aplikasi tidak digunakan</string>
+    <string name="whatsapp_cleaner">Pembersih WhatsApp</string>
+    <string name="quick_whatsapp_clean">Pembersihan Pantas WhatsApp</string>
+    <string name="unused_apps">Aplikasi tidak digunakan</string>
+    <string name="clean_now">Bersihkan Sekarang</string>
+    <string name="large_files">Fail Besar</string>
+    <string name="similar_images">Imej Serupa</string>
+    <string name="duplicate_images">Imej Pendua</string>
+    <string name="free_up_to">Bebaskan sehingga</string>
+    <string name="recommended">Disyorkan</string>
+    <string name="home">Laman Utama</string>
+    <string name="tools">Alat</string>
+    <string name="settings">Tetapan</string>
+    <string name="phone_cleaner">Pembersih Telefon ・ Pembersihan Storan</string>
+
+    <string name="splash_description">Selamat datang ke Pembersih Telefon ・ Pembersihan Storan!\nUntuk menyesuaikan pengalaman anda dan membebaskan ruang, aplikasi mengakses aplikasi yang dipasang untuk memberi cadangan pintar dan mengoptimumkan prestasi peranti anda.</string>
+
+    <string name="terms_privacy_text">Dengan menekan "Mula", anda mengesahkan bahawa anda telah membaca Terma Perkhidmatan dan Polisi Privasi kami.</string>
+
+    <string name="used_by_apps">Digunakan oleh aplikasi</string>
+    <string name="storage_used">Storan digunakan</string>
+    <string name="installed">Dipasang</string>
+    <string name="system">Sistem</string>
+    <string name="drainers">Aplikasi penggunaan tinggi</string>
+    <string name="storage">Storan</string>
+    <string name="data">Data</string>
+    <string name="key_usage">Penggunaan utama</string>
+    <string name="last_7_days">7 hari terakhir</string>
+    <string name="last_24_hours">24 jam terakhir</string>
+    <string name="enum_times_opened">Bilangan dibuka</string>
+    <string name="enum_screen_time">Masa skrin</string>
+    <string name="analyzing_apps">Menganalisis aplikasi…</string>
+
+    <string name="terms_of_service">Terma Perkhidmatan</string>
+    <string name="privacy_policy">Polisi Privasi</string>
+    <string name="get_started">Mula</string>
+    <string name="languages">Bahasa</string>
+    <string name="continue_text">Teruskan</string>
+
+    <string name="onboarding_title_1">Bebaskan Ruang</string>
+    <string name="onboarding_title_2">Keputusan Pantas</string>
+    <string name="onboarding_title_3">Pemampatan Pintar</string>
+    <string name="onboarding_title_4">Ujian Prestasi Pantas</string>
+
+    <string name="onboarding_main_text_1">+40%</string>
+    <string name="onboarding_main_text_2">8 Jam</string>
+    <string name="onboarding_main_text_3">60%</string>
+    <string name="onboarding_main_text_4">40%</string>
+
+    <string name="onboarding_description_1">Tingkatkan ruang dan nikmati lebih banyak kandungan</string>
+    <string name="onboarding_description_2">Jimat masa pembersihan dan gunakan telefon dengan lebih efektif</string>
+    <string name="onboarding_description_3">Simpan lebih banyak foto, video dan aplikasi dengan selamat</string>
+    <string name="onboarding_description_4">Semak kelajuan internet sebenar dengan satu ketikan</string>
+
+    <string name="permissions_missing">3 kebenaran tidak lengkap</string>
+    <string name="permission_description">Dengan memberikan kebenaran, aplikasi akan membantu mengurus storan dan mempercepatkan peranti anda.</string>
+
+    <string name="all_files_access">Akses semua fail</string>
+    <string name="usage_access">Akses penggunaan</string>
+    <string name="notifications">Notifikasi</string>
+
+    <string name="subscribe_now">Langgan Sekarang</string>
+    <string name="close">Tutup</string>
+
+    <string name="videos">Video</string>
+    <string name="images">Imej</string>
+    <string name="audio">Audio</string>
+    <string name="documents">Dokumen</string>
+    <string name="total_used">Jumlah Digunakan</string>
+
+    <string name="no_junk_data_found">Tiada data tidak diperlukan ditemui</string>
+    <string name="file_type">Jenis fail</string>
+    <string name="filter_by">Tapis mengikut</string>
+    <string name="folders">Folder</string>
+    <string name="sort_by">Susun mengikut</string>
+    <string name="show_only">Tunjukkan sahaja</string>
+    <string name="select_all">Pilih Semua</string>
+    <string name="delete_selected">Padam Terpilih</string>
+    <string name="reset">Tetapkan Semula</string>
+    <string name="apply">Guna</string>
+    <string name="analyzing_media">Menganalisis media…</string>
+
+    <string name="empty_folders">Folder kosong</string>
+    <string name="photo_compressor">Pemampat Foto</string>
+    <string name="compress_selected">Mampat Terpilih</string>
+
+    <string name="high">Tinggi</string>
+    <string name="medium">Sederhana</string>
+    <string name="low">Rendah</string>
+
+    <string name="string_quick_scan_patent_details">%1$s/%2$s - %3$d/%4$d item</string>
+
+    <string name="string_hidden_caches">Cache tersembunyi</string>
+    <string name="string_visible_caches">Cache kelihatan</string>
+
+    <string name="temp_files">Fail sementara</string>
+    <string name="thumbnails">Thumbnail</string>
+    <string name="Key_cache">Cache</string>
+    <string name="installed_apks">APK Dipasang</string>
+    <string name="Key_trash">Tong Sampah</string>
+    <string name="downloads">Muat Turun</string>
+    <string name="large_old_files">Fail besar &amp; lama</string>
+    <string name="finish_cleaning">Pembersihan selesai</string>
+    <string name="selected">Terpilih</string>
+    <string name="need_to_review">Perlu semakan</string>
+
+    <string name="allow_permission">Benarkan kebenaran</string>
+    <string name="press_back_again_to_exit">Tekan kembali sekali lagi untuk keluar</string>
+
+    <string name="loading_installed_apps">Memuat aplikasi dipasang…</string>
+    <string name="analyzing_usage">Menganalisis penggunaan aplikasi…</string>
+    <string name="preparing_insights">Menyediakan maklumat…</string>
+    <string name="loading_charts">Memuat carta…</string>
+    <string name="almost_done">Hampir selesai…</string>
+
+    <string name="speed_test">Ujian Kelajuan</string>
+    <string name="run">Jalankan…</string>
+    <string name="selecting_best_server">Memilih pelayan terbaik</string>
+    <string name="no_connect">Tiada sambungan internet, aktifkan dan cuba semula</string>
+
+    <string name="ping">Ping</string>
+    <string name="download">Muat Turun</string>
+    <string name="upload">Muat Naik</string>
+    <string name="restart">Mulakan Semula</string>
+
+    <string name="sleep_mode">Mod Tidur</string>
+    <string name="whatsapp_manager">Pengurus WhatsApp</string>
+
+    <string name="make_space_for_what_you_love">Buat ruang untuk apa yang anda suka</string>
+
+    <string name="deep_clean_helps_you_safely_find_and_delete_hidden_cache_files_so_your_device_stays_light_and_fast">
+Pembersihan Mendalam membantu anda mencari dan memadam fail cache tersembunyi dengan selamat supaya peranti kekal ringan dan pantas.
+</string>
+
+    <string name="see_scan_result">Lihat keputusan imbasan</string>
+    <string name="unused_files">Fail tidak digunakan</string>
+    <string name="clean_selected">Bersihkan Terpilih</string>
+
+    <string name="cleaning_data">Membersihkan data…</string>
+    <string name="error_data">Ralat membaca fail. Sila cuba lagi.</string>
+    <string name="no_unused_file">Tiada fail tidak digunakan</string>
+    <string name="loading_data">Memuat data…</string>
+
+    <string name="jitter">Goyangan</string>
+    <string name="provider">Penyedia</string>
+    <string name="server">Pelayan</string>
+
+    <string name="clean_like_a_pro_lifetime_access">Bersihkan seperti profesional: Akses Seumur Hidup</string>
+
+    <string name="get_lifetime_access_for_a_one_time_fee_and_nsave_in_the_long_run">Dapatkan akses seumur hidup dengan bayaran sekali dan jimat dalam jangka panjang</string>
+
+    <string name="lifetime">Seumur Hidup</string>
+
+    <string name="unlock_forever_pay_once_includes_all_features">Buka kunci selamanya, bayaran sekali untuk semua ciri</string>
+
+    <string name="limited_offer_90_off">Tawaran Terhad — 90% Off</string>
+
+    <string name="subscription_will_auto_renew_cancel_anytime">Langganan akan diperbaharui secara automatik. Boleh dibatalkan bila-bila masa.</string>
+
+    <string name="rs_399_00">RM399.00</string>
+
+    <string name="enable_notifications">Dayakan notifikasi</string>
+    <string name="clear_all_notifications">Kosongkan semua notifikasi</string>
+    <string name="setting">Tetapan</string>
+
+    <string name="sleep_mode_helps_you_focus_by_pausing_multiple_apps_at_once_it_temporarily_stops_background_activity_and_notifications_until_you_reopen_those_apps_please_note_that_some_important_alerts_may_be_missed_during_this_time">
+Mod Tidur membantu anda fokus dengan menghentikan sementara beberapa aplikasi sekaligus. Aktiviti latar belakang dan notifikasi dihentikan sementara sehingga anda membuka semula aplikasi. Sesetengah notifikasi penting mungkin terlepas semasa ini.
+</string>
+
+    <string name="see_stoppable_apps">Lihat aplikasi yang boleh dihentikan</string>
+
+    <string name="click_on_button_to_check_internet_speed">Klik butang untuk semak kelajuan internet</string>
+
+    <string name="unlock_even_more_cleaning_power">Buka lebih banyak kuasa pembersihan!</string>
+
+    <string name="take_your_cleaning_to_the_next_level">Bawa pembersihan anda ke tahap seterusnya</string>
+
+    <string name="remove_ads">Alihkan iklan</string>
+    <string name="continue_with_free_version">Teruskan dengan versi percuma</string>
+
+    <string name="by_subscribing_you_agree_to_our_terms_of_service_and_privacy_policy">Dengan melanggan, anda bersetuju dengan Terma Perkhidmatan dan Polisi Privasi kami</string>
+
+    <string name="yearly_plan">Pelan Tahunan</string>
+    <string name="monthly_plan">Pelan Bulanan</string>
+
+    <string name="space_setting">Tetapan Ruang</string>
+
+    <string name="unlock_premium_access_nfor_free">Buka akses premium secara percuma!</string>
+
+    <string name="watch_an_ad_go_premium_enjoy_all_nfeatures_free_for_the_next_24_hours">Tonton iklan dan dapatkan Premium! Nikmati semua ciri secara percuma selama 24 jam akan datang.</string>
+
+    <string name="watch_ad_amp_unlock"><![CDATA[Tonton iklan dan buka kunci]]></string>
+
+    <string name="_6_gb_total_used">Jumlah 6GB digunakan</string>
+
+    <string name="no_files_found">Tiada fail ditemui</string>
+    <string name="free_up_space">Bebaskan ruang</string>
+    <string name="no_unused_files_found">Tiada fail tidak digunakan ditemui</string>
+    <string name="app_manage">Pengurus Aplikasi</string>
+    <string name="app_dairy">Diari Aplikasi</string>
+    <string name="app_usage">Penggunaan Aplikasi</string>
+    <string name="app_notification">Pembersih Pemberitahuan</string>
+    <string name="similar_photos">Foto Serupa</string>
+    <string name="big_file">Pembersih Fail Besar</string>
+    <string name="empty_folder">Pembersih Folder Kosong</string>
+    <string name="screenshot_cleaner">Pembersih Tangkapan Skrin</string>
+    <string name="life_time">Akses Seumur Hidup</string>
+    <string name="go_premium">Go Premium</string>
+    <string name="notificationss">Pemberitahuan</string>
+    <string name="rate_us">Nilaikan Kami</string>
+    <string name="share">Kongsi</string>
+    <string name="click_btn">Klik pada Butang untuk menyemak Kelajuan Internet</string>
+    <string name="test_comp">Ujian Selesai - Ketik untuk menguji sekali lagi</string>
+    <string name="selecting_server">Memilih pelayan terbaik</string>
+    <string name="selected_Server">Pelayan dipilih - Memulakan ujian...</string>
+    <string name="testing_ping">Pengujian Ping</string>
+    <string name="testing_down">Pengujian Muat Turun</string>
+    <string name="testing_upload">Pengujian Muat Naik</string>
+    <string name="no_connection">Tiada Sambungan</string>
+    <string name="whats_videos">Video WhatsApp</string>
+    <string name="whats_audios">Audio WhatsApp</string>
+    <string name="whats_image">Imej WhatsApp</string>
+    <string name="whats_doc">Dokumen WhatsApp</string>
+    <string name="no_whatsapp">Maaf, tiada data whatsapp wujud</string>
+</resources>

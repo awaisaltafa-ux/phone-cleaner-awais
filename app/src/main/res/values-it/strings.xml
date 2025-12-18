@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone Cleaner ・Storage Cleaner</string>
+    <string name="unnecessary_data">Dati non necessari</string>
+    <string name="hidden_caches">Cache nascoste</string>
+    <string name="files_to_review">File da revisionare</string>
+    <string name="deep_clean">Pulizia Profonda</string>
+    <string name="force_stop">Forza arresto</string>
+    <string name="uninstall">Disinstalla</string>
+    <string name="sleep_mood">Modalità Sonno</string>
+    <string name="quick_clean">Pulizia Rapida</string>
+    <string name="clean_guide">Guida alla Pulizia</string>
+    <string name="how_to_manually_cleanup">Come pulire manualmente</string>
+    <string name="file_manager">Gestore File</string>
+    <string name="manage_your_files">Gestisci i tuoi file</string>
+    <string name="app_manager">Gestore App</string>
+    <string name="remove_unused_apps">Rimuovi app inutilizzate</string>
+    <string name="whatsapp_cleaner">Pulitore WhatsApp</string>
+    <string name="quick_whatsapp_clean">Pulizia WhatsApp Rapida</string>
+    <string name="unused_apps">App inutilizzate</string>
+    <string name="clean_now">Pulisci ora</string>
+    <string name="large_files">File di grandi dimensioni</string>
+    <string name="similar_images">Immagini simili</string>
+    <string name="duplicate_images">Immagini duplicate</string>
+    <string name="free_up_to">Libera fino a</string>
+    <string name="recommended">Consigliato</string>
+    <string name="home">Home</string>
+    <string name="tools">Strumenti</string>
+    <string name="settings">Impostazioni</string>
+    <string name="phone_cleaner">Phone Cleaner ・ Pulizia Archiviazione</string>
+
+    <string name="splash_description">Benvenuto in Phone Cleaner ・ Pulizia Archiviazione!\nPer personalizzare la tua esperienza e aiutarti a liberare spazio, l’app accede alle tue applicazioni installate per offrire suggerimenti intelligenti e ottimizzare le prestazioni del tuo dispositivo.</string>
+
+    <string name="terms_privacy_text">Toccando "Inizia" confermi di aver letto i nostri Termini di Servizio e l Informativa sulla Privacy.</string>
+
+    <string name="used_by_apps">Utilizzato dalle app</string>
+    <string name="storage_used">Archiviazione utilizzata</string>
+    <string name="installed">Installato</string>
+    <string name="system">Sistema</string>
+    <string name="drainers">Consumatori</string>
+    <string name="storage">Archiviazione</string>
+    <string name="data">Dati</string>
+    <string name="key_usage">Utilizzo chiave</string>
+    <string name="last_7_days">Ultimi 7 giorni</string>
+    <string name="last_24_hours">Ultime 24 ore</string>
+    <string name="enum_times_opened">Volte aperto</string>
+    <string name="enum_screen_time">Tempo sullo schermo</string>
+    <string name="analyzing_apps">Analisi delle app…</string>
+
+    <string name="terms_of_service">Termini di Servizio</string>
+    <string name="privacy_policy">Informativa sulla Privacy</string>
+    <string name="get_started">Inizia</string>
+    <string name="languages">Lingue</string>
+    <string name="continue_text">Continua</string>
+
+    <string name="onboarding_title_1">Libera Spazio</string>
+    <string name="onboarding_title_2">Risultati più veloci</string>
+    <string name="onboarding_title_3">Compressore Intelligente</string>
+    <string name="onboarding_title_4">Test rapido delle prestazioni</string>
+
+    <string name="onboarding_main_text_1">+40%</string>
+    <string name="onboarding_main_text_2">8h</string>
+    <string name="onboarding_main_text_3">60%</string>
+    <string name="onboarding_main_text_4">40%</string>
+
+    <string name="onboarding_description_1">Espandi il tuo spazio, goditi più contenuti</string>
+    <string name="onboarding_description_2">Risparmia tempo sulla pulizia, usa meglio il telefono</string>
+    <string name="onboarding_description_3">Conserva più foto, video e app senza preoccupazioni</string>
+    <string name="onboarding_description_4">Un tocco per conoscere la reale velocità internet</string>
+
+    <string name="permissions_missing">3 permessi mancanti</string>
+    <string name="permission_description">Concedendo l’accesso, l’app può aiutarti a gestire l’archiviazione e mantenere il telefono veloce.</string>
+
+    <string name="all_files_access">Accesso a tutti i file</string>
+    <string name="usage_access">Accesso utilizzo</string>
+    <string name="notifications">Notifiche</string>
+
+    <string name="subscribe_now">Abbonati ora</string>
+    <string name="close">Chiudi</string>
+
+    <string name="videos">Video</string>
+    <string name="images">Immagini</string>
+    <string name="audio">Audio</string>
+    <string name="documents">Documenti</string>
+    <string name="total_used">Totale utilizzato</string>
+
+    <string name="no_junk_data_found">Nessun dato superfluo trovato</string>
+    <string name="file_type">Tipo di file</string>
+    <string name="filter_by">Filtra per</string>
+    <string name="folders">Cartelle</string>
+    <string name="sort_by">Ordina per</string>
+    <string name="show_only">Mostra solo</string>
+    <string name="select_all">Seleziona tutto</string>
+    <string name="delete_selected">Elimina selezionati</string>
+    <string name="reset">Reimposta</string>
+    <string name="apply">Applica</string>
+    <string name="analyzing_media">Analisi dei media…</string>
+
+    <string name="empty_folders">Cartelle vuote</string>
+    <string name="photo_compressor">Compressore foto</string>
+    <string name="compress_selected">Comprimi selezionati</string>
+
+    <string name="high">Alta</string>
+    <string name="medium">Media</string>
+    <string name="low">Bassa</string>
+
+    <string name="string_quick_scan_patent_details">%1$s/%2$s - %3$d/%4$d elementi</string>
+
+    <string name="string_hidden_caches">Cache nascoste</string>
+    <string name="string_visible_caches">Cache visibili</string>
+
+    <string name="temp_files">File temporanei</string>
+    <string name="thumbnails">Miniature</string>
+    <string name="Key_cache">Cache</string>
+    <string name="installed_apks">APK installati</string>
+    <string name="Key_trash">Cestino</string>
+    <string name="downloads">Download</string>
+    <string name="large_old_files">File grandi e vecchi</string>
+    <string name="finish_cleaning">Termina pulizia</string>
+    <string name="selected">SELEZIONATO</string>
+    <string name="need_to_review">Da revisionare</string>
+
+    <string name="allow_permission">Consenti permesso</string>
+    <string name="press_back_again_to_exit">Premi di nuovo indietro per uscire</string>
+
+    <string name="loading_installed_apps">Caricamento app installate…</string>
+    <string name="analyzing_usage">Analisi utilizzo app…</string>
+    <string name="preparing_insights">Preparazione analisi…</string>
+    <string name="loading_charts">Caricamento grafici…</string>
+    <string name="almost_done">Quasi finito…</string>
+
+    <string name="speed_test">Test Velocità</string>
+    <string name="run">Avvio…</string>
+    <string name="selecting_best_server">Selezione del miglior server</string>
+    <string name="no_connect">Nessuna connessione Internet, abilitala e riprova</string>
+
+    <string name="ping">Ping</string>
+    <string name="download">Download</string>
+    <string name="upload">Upload</string>
+    <string name="restart">Riavvia</string>
+
+    <string name="sleep_mode">Modalità Sonno</string>
+    <string name="whatsapp_manager">Gestore WhatsApp</string>
+
+    <string name="make_space_for_what_you_love">Fai spazio a ciò che ami</string>
+
+    <string name="deep_clean_helps_you_safely_find_and_delete_hidden_cache_files_so_your_device_stays_light_and_fast">La Pulizia Profonda ti aiuta a trovare ed eliminare in sicurezza i file di cache nascosti così il tuo dispositivo rimane leggero e veloce.</string>
+
+    <string name="see_scan_result">Vedi risultato scansione</string>
+    <string name="unused_files">File inutilizzati</string>
+    <string name="clean_selected">Pulisci selezionati</string>
+
+    <string name="cleaning_data">Pulizia dei dati…</string>
+    <string name="error_data">Errore nel caricamento dei file. Riprova.</string>
+    <string name="no_unused_file">Nessun file inutilizzato</string>
+    <string name="loading_data">Caricamento dati</string>
+
+    <string name="jitter">Jitter</string>
+    <string name="provider">Provider</string>
+    <string name="server">Server</string>
+
+    <string name="clean_like_a_pro_lifetime_access">Pulisci come un Pro: Accesso a vita</string>
+
+    <string name="get_lifetime_access_for_a_one_time_fee_and_nsave_in_the_long_run">Ottieni accesso a vita con un pagamento unico\ne risparmia nel lungo periodo.</string>
+
+    <string name="lifetime">A vita</string>
+
+    <string name="unlock_forever_pay_once_includes_all_features">Sblocca per sempre, paga una volta. Include tutte le funzioni</string>
+
+    <string name="limited_offer_90_off">Offerta Limitata 90% DI SCONTO</string>
+
+    <string name="subscription_will_auto_renew_cancel_anytime">L’abbonamento si rinnoverà automaticamente. Puoi annullarlo in qualsiasi momento.</string>
+
+    <string name="rs_399_00">Rs 399,00</string>
+
+    <string name="enable_notifications">Abilita notifiche</string>
+    <string name="clear_all_notifications">Cancella tutte le notifiche</string>
+    <string name="setting">Impostazione</string>
+
+    <string name="sleep_mode_helps_you_focus_by_pausing_multiple_apps_at_once_it_temporarily_stops_background_activity_and_notifications_until_you_reopen_those_apps_please_note_that_some_important_alerts_may_be_missed_during_this_time">
+La Modalità Sonno ti aiuta a concentrarti sospendendo più app contemporaneamente. Interrompe temporaneamente l’attività in background e le notifiche finché non riapri tali app. Nota che alcuni avvisi importanti potrebbero essere persi durante questo periodo.
+</string>
+
+    <string name="see_stoppable_apps">Vedi app arrestabili</string>
+
+    <string name="click_on_button_to_check_internet_speed">Clicca il pulsante per controllare la velocità Internet</string>
+
+    <string name="unlock_even_more_cleaning_power">Sblocca ancora più potenza di pulizia!</string>
+
+    <string name="take_your_cleaning_to_the_next_level">Porta la tua pulizia al livello successivo</string>
+
+    <string name="remove_ads">Rimuovi annunci</string>
+    <string name="continue_with_free_version">Continua con la versione gratuita</string>
+
+    <string name="by_subscribing_you_agree_to_our_terms_of_service_and_privacy_policy">Abbonandoti accetti i nostri Termini di Servizio e l’Informativa sulla Privacy</string>
+
+    <string name="yearly_plan">Piano annuale</string>
+    <string name="monthly_plan">Piano mensile</string>
+
+    <string name="space_setting">Impostazione spazio</string>
+
+    <string name="unlock_premium_access_nfor_free">Sblocca l’accesso Premium\ngratuitamente!</string>
+
+    <string name="watch_an_ad_go_premium_enjoy_all_nfeatures_free_for_the_next_24_hours">Guarda un annuncio e diventa Premium! Goditi tutte\nle funzioni gratis per le prossime 24 ore.</string>
+
+    <string name="watch_ad_amp_unlock"><![CDATA[Guarda Annuncio & Sblocca]]></string>
+
+    <string name="_6_gb_total_used">6 GB Totali Utilizzati</string>
+
+    <string name="no_files_found">Nessun file trovato</string>
+    <string name="free_up_space">Libera spazio</string>
+    <string name="no_unused_files_found">Nessun file inutilizzato trovato</string>
+    <string name="app_manage">Gestione App</string>
+    <string name="app_dairy">Diario App</string>
+    <string name="app_usage">Utilizzo App</string>
+    <string name="app_notification">Pulizia Notifiche</string>
+    <string name="similar_photos">Foto Simili</string>
+    <string name="big_file">Pulizia File Grandi</string>
+    <string name="empty_folder">Pulizia Cartelle Vuote</string>
+    <string name="screenshot_cleaner">Pulizia Screenshot</string>
+    <string name="life_time">Accesso a Vita</string>
+    <string name="go_premium">Passa a Premium</string>
+    <string name="notificationss">Notifica</string>
+    <string name="rate_us">Valutaci</string>
+    <string name="share">Condividi</string>
+    <string name="click_btn">Clicca sul pulsante per verificare la velocità di Internet</string>
+    <string name="test_comp">Test completato - Tocca per ripetere il test</string>
+    <string name="selecting_server">Selezione del server migliore</string>
+    <string name="selected_Server">Server selezionato - Avvio test...</string>
+    <string name="testing_ping">Ping di test</string>
+    <string name="testing_down">Scaricamento di test</string>
+    <string name="testing_upload">Caricamento di test</string>
+    <string name="no_connection">Nessuna connessione</string>
+    <string name="whats_videos">Video di WhatsApp</string>
+    <string name="whats_audios">Audio di WhatsApp</string>
+    <string name="whats_image">Immagini di WhatsApp</string>
+    <string name="whats_doc">Documenti di WhatsApp</string>
+    <string name="no_whatsapp">Spiacenti, no esistono dati whatsapp</string>
+</resources>

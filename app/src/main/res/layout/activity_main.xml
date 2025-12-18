@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".ui.activities.MainActivity">
+
+    <!--
+
+
+    <FrameLayout
+         android:id="@+id/banner_container"
+         android:layout_width="match_parent"
+         android:layout_height="@dimen/_55sdp"
+         android:visibility="visible"
+         app:layout_constraintEnd_toEndOf="parent"
+         app:layout_constraintStart_toStartOf="parent"
+         app:layout_constraintTop_toTopOf="parent">
+
+         <com.facebook.shimmer.ShimmerFrameLayout
+             android:id="@+id/shimmer_container_banner"
+             android:layout_width="match_parent"
+             android:layout_height="match_parent"
+             android:background="@drawable/bg_card_ads"
+             app:shimmer_auto_start="true"
+             app:shimmer_base_color="#ccc">
+
+             <RelativeLayout
+                 android:layout_width="fill_parent"
+                 android:layout_height="56dip"
+                 android:background="@color/colorWhite">
+
+                 <LinearLayout
+                     android:layout_width="match_parent"
+                     android:layout_height="match_parent"
+                     android:gravity="center"
+                     android:orientation="horizontal">
+
+                     <ImageView
+                         android:layout_width="50dip"
+                         android:layout_height="50dip"
+                         android:background="@color/lightTransparent"
+                         android:padding="5dip"
+                         android:scaleType="centerCrop" />
+
+                     <LinearLayout
+                         android:layout_width="0dip"
+                         android:layout_height="match_parent"
+                         android:layout_gravity="center"
+                         android:layout_marginLeft="5dip"
+                         android:layout_marginRight="5dip"
+                         android:layout_weight="1"
+                         android:gravity="center"
+                         android:orientation="vertical">
+
+                         <TextView
+                             android:layout_width="match_parent"
+                             android:layout_height="wrap_content"
+                             android:layout_marginTop="5dip"
+                             android:background="@color/lightTransparent"
+                             android:ellipsize="end"
+                             android:lines="1"
+                             android:textColor="@android:color/black"
+                             android:textSize="15.0sp" />
+
+                         <TextView
+                             android:layout_width="match_parent"
+                             android:layout_height="wrap_content"
+                             android:layout_marginBottom="5dip"
+                             android:background="@color/lightTransparent"
+                             android:ellipsize="end"
+                             android:lines="1"
+                             android:textColor="@android:color/darker_gray"
+                             android:textSize="14.0sp" />
+
+                     </LinearLayout>
+
+                     <Button
+                         android:layout_width="wrap_content"
+                         android:layout_height="wrap_content"
+                         android:layout_gravity="center"
+                         android:layout_marginTop="5dip"
+                         android:layout_marginRight="10dip"
+                         android:layout_marginBottom="5dip"
+                         android:background="@color/lightTransparent"
+                         android:gravity="center"
+                         android:paddingLeft="5dip"
+                         android:paddingRight="5dip"
+                         android:textColor="@android:color/white"
+                         android:textSize="12.0sp"
+                         android:textStyle="bold" />
+
+                 </LinearLayout>
+
+                 <TextView
+                     style="@style/AppTheme.Ads"
+                     android:layout_alignParentLeft="true"
+                     android:layout_alignParentTop="true" />
+             </RelativeLayout>
+         </com.facebook.shimmer.ShimmerFrameLayout>
+     </FrameLayout>
+
+     -->
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/navContainer"
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginVertical="@dimen/_4sdp"
+        app:defaultNavHost="true"
+        app:layout_constraintBottom_toTopOf="@+id/bottomNavigation"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:navGraph="@navigation/nav_graph" />
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/light_gray"
+        app:itemActiveIndicatorStyle="@android:color/transparent"
+        app:itemIconTint="@color/bottom_nav_item_color"
+        app:itemTextColor="@color/bottom_nav_item_color"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/navContainer"
+        app:menu="@menu/bottom_nav_menu" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

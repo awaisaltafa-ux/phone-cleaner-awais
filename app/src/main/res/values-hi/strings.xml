@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone Cleaner ・Storage Cleaner</string>
+    <string name="unnecessary_data">अनावश्यक डेटा</string>
+    <string name="hidden_caches">छिपा कैश</string>
+    <string name="files_to_review">समीक्षा के लिए फ़ाइलें</string>
+    <string name="deep_clean">डीप क्लीन</string>
+    <string name="force_stop">फोर्स स्टॉप</string>
+    <string name="uninstall">अनइंस्टॉल</string>
+    <string name="sleep_mood">स्लीप मोड</string>
+    <string name="quick_clean">त्वरित सफाई</string>
+    <string name="clean_guide">सफाई गाइड</string>
+    <string name="how_to_manually_cleanup">मैन्युअल रूप से कैसे साफ करें</string>
+    <string name="file_manager">फ़ाइल मैनेजर</string>
+    <string name="manage_your_files">अपनी फ़ाइलें प्रबंधित करें</string>
+    <string name="app_manager">ऐप मैनेजर</string>
+    <string name="remove_unused_apps">अनुपयोगी ऐप्स हटाएँ</string>
+    <string name="whatsapp_cleaner">व्हाट्सऐप क्लीनर</string>
+    <string name="quick_whatsapp_clean">त्वरित व्हाट्सऐप सफाई</string>
+    <string name="unused_apps">अनुपयोगी ऐप्स</string>
+    <string name="clean_now">अभी साफ करें</string>
+    <string name="large_files">बड़े फ़ाइलें</string>
+    <string name="similar_images">समान छवियाँ</string>
+    <string name="duplicate_images">डुप्लिकेट छवियाँ</string>
+    <string name="free_up_to">इतनी जगह खाली करें</string>
+    <string name="recommended">अनुशंसित</string>
+    <string name="home">होम</string>
+    <string name="tools">टूल्स</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="phone_cleaner">फोन क्लीनर ・ स्टोरेज सफाई</string>
+
+    <string name="splash_description">Phone Cleaner ・ स्टोरेज क्लीनिंग में आपका स्वागत है!\nआपका अनुभव बेहतर बनाने और जगह खाली करने के लिए, ऐप आपके इंस्टॉल किए गए ऐप्स तक पहुंचकर स्मार्ट सुझाव देती है और आपके डिवाइस के प्रदर्शन को अनुकूलित करती है।</string>
+
+    <string name="terms_privacy_text">"शुरू करें" दबाकर आप हमारी सेवा की शर्तें और गोपनीयता नीति पढ़ने की पुष्टि करते हैं।</string>
+
+    <string name="used_by_apps">ऐप्स द्वारा उपयोग</string>
+    <string name="storage_used">उपयोग किया गया स्टोरेज</string>
+    <string name="installed">इंस्टॉल किया हुआ</string>
+    <string name="system">सिस्टम</string>
+    <string name="drainers">अधिक उपयोग करने वाले ऐप्स</string>
+    <string name="storage">स्टोरेज</string>
+    <string name="data">डेटा</string>
+    <string name="key_usage">मुख्य उपयोग</string>
+    <string name="last_7_days">पिछले 7 दिन</string>
+    <string name="last_24_hours">पिछले 24 घंटे</string>
+    <string name="enum_times_opened">बार खोला गया</string>
+    <string name="enum_screen_time">स्क्रीन टाइम</string>
+    <string name="analyzing_apps">ऐप्स का विश्लेषण…</string>
+
+    <string name="terms_of_service">सेवा की शर्तें</string>
+    <string name="privacy_policy">गोपनीयता नीति</string>
+    <string name="get_started">शुरू करें</string>
+    <string name="languages">भाषाएँ</string>
+    <string name="continue_text">जारी रखें</string>
+
+    <string name="onboarding_title_1">जगह खाली करें</string>
+    <string name="onboarding_title_2">तेज़ परिणाम</string>
+    <string name="onboarding_title_3">स्मार्ट कंप्रेसर</string>
+    <string name="onboarding_title_4">त्वरित परफॉर्मेंस टेस्ट</string>
+
+    <string name="onboarding_main_text_1">+40%</string>
+    <string name="onboarding_main_text_2">8 घंटे</string>
+    <string name="onboarding_main_text_3">60%</string>
+    <string name="onboarding_main_text_4">40%</string>
+
+    <string name="onboarding_description_1">अपनी जगह बढ़ाएँ और अधिक कंटेंट का आनंद लें</string>
+    <string name="onboarding_description_2">सफाई में समय बचाएँ और फोन का बेहतर उपयोग करें</string>
+    <string name="onboarding_description_3">और अधिक फ़ोटो, वीडियो और ऐप्स बिना चिंता रखें</string>
+    <string name="onboarding_description_4">एक टैप में अपनी वास्तविक इंटरनेट स्पीड जानें</string>
+
+    <string name="permissions_missing">3 अनुमतियाँ गायब हैं</string>
+    <string name="permission_description">अनुमति देने पर ऐप स्टोरेज प्रबंधित करने और आपके फोन को तेज़ रखने में मदद कर सकती है।</string>
+
+    <string name="all_files_access">सभी फ़ाइलों की अनुमति</string>
+    <string name="usage_access">उपयोग एक्सेस</string>
+    <string name="notifications">सूचनाएँ</string>
+
+    <string name="subscribe_now">अभी सब्सक्राइब करें</string>
+    <string name="close">बंद करें</string>
+
+    <string name="videos">वीडियो</string>
+    <string name="images">छवियाँ</string>
+    <string name="audio">ऑडियो</string>
+    <string name="documents">दस्तावेज़</string>
+    <string name="total_used">कुल उपयोग</string>
+
+    <string name="no_junk_data_found">कोई जंक डेटा नहीं मिला</string>
+    <string name="file_type">फ़ाइल प्रकार</string>
+    <string name="filter_by">फ़िल्टर करें</string>
+    <string name="folders">फ़ोल्डर</string>
+    <string name="sort_by">क्रमबद्ध करें</string>
+    <string name="show_only">केवल दिखाएँ</string>
+    <string name="select_all">सभी चुनें</string>
+    <string name="delete_selected">चयनित हटाएँ</string>
+    <string name="reset">रीसेट</string>
+    <string name="apply">लागू करें</string>
+    <string name="analyzing_media">मीडिया का विश्लेषण…</string>
+
+    <string name="empty_folders">खाली फ़ोल्डर</string>
+    <string name="photo_compressor">फ़ोटो कंप्रेसर</string>
+    <string name="compress_selected">चयनित कंप्रेस करें</string>
+
+    <string name="high">उच्च</string>
+    <string name="medium">मध्यम</string>
+    <string name="low">कम</string>
+
+    <string name="string_quick_scan_patent_details">%1$s/%2$s - %3$d/%4$d आइटम</string>
+
+    <string name="string_hidden_caches">छिपा कैश</string>
+    <string name="string_visible_caches">दिखने वाला कैश</string>
+
+    <string name="temp_files">अस्थायी फ़ाइलें</string>
+    <string name="thumbnails">थंबनेल</string>
+    <string name="Key_cache">कैश</string>
+    <string name="installed_apks">इंस्टॉल किए गए APKs</string>
+    <string name="Key_trash">कचरा</string>
+    <string name="downloads">डाउनलोड</string>
+    <string name="large_old_files">बड़ी और पुरानी फ़ाइलें</string>
+    <string name="finish_cleaning">सफाई पूरी करें</string>
+    <string name="selected">चयनित</string>
+    <string name="need_to_review">समीक्षा आवश्यक</string>
+
+    <string name="allow_permission">अनुमति दें</string>
+    <string name="press_back_again_to_exit">बाहर निकलने के लिए फिर से दबाएँ</string>
+
+    <string name="loading_installed_apps">इंस्टॉल किए गए ऐप्स लोड हो रहे हैं…</string>
+    <string name="analyzing_usage">ऐप उपयोग का विश्लेषण…</string>
+    <string name="preparing_insights">जानकारी तैयार की जा रही है…</string>
+    <string name="loading_charts">चार्ट लोड हो रहे हैं…</string>
+    <string name="almost_done">लगभग तैयार…</string>
+
+    <string name="speed_test">स्पीड टेस्ट</string>
+    <string name="run">चलाएँ…</string>
+    <string name="selecting_best_server">सर्वश्रेष्ठ सर्वर चुना जा रहा है</string>
+    <string name="no_connect">इंटरनेट कनेक्शन नहीं है, सक्षम करें और पुनः प्रयास करें</string>
+
+    <string name="ping">पिंग</string>
+    <string name="download">डाउनलोड</string>
+    <string name="upload">अपलोड</string>
+    <string name="restart">पुनः प्रारंभ</string>
+
+    <string name="sleep_mode">स्लीप मोड</string>
+    <string name="whatsapp_manager">व्हाट्सऐप मैनेजर</string>
+
+    <string name="make_space_for_what_you_love">जो आप पसंद करते हैं उसके लिए जगह बनाएँ</string>
+
+    <string name="deep_clean_helps_you_safely_find_and_delete_hidden_cache_files_so_your_device_stays_light_and_fast">
+डीप क्लीन आपको छिपी हुई कैश फ़ाइलों को सुरक्षित रूप से खोजने और हटाने में मदद करता है, जिससे आपका डिवाइस हल्का और तेज़ रहता है।
+</string>
+
+    <string name="see_scan_result">स्कैन परिणाम देखें</string>
+    <string name="unused_files">अनुपयोगी फ़ाइलें</string>
+    <string name="clean_selected">चयनित साफ करें</string>
+
+    <string name="cleaning_data">डेटा साफ़ किया जा रहा है…</string>
+    <string name="error_data">फ़ाइलें लोड करने में त्रुटि। पुनः प्रयास करें।</string>
+    <string name="no_unused_file">कोई अनुपयोगी फ़ाइल नहीं</string>
+    <string name="loading_data">डेटा लोड हो रहा है…</string>
+
+    <string name="jitter">जिटर</string>
+    <string name="provider">प्रदाता</string>
+    <string name="server">सर्वर</string>
+
+    <string name="clean_like_a_pro_lifetime_access">प्रो की तरह साफ करें : लाइफटाइम एक्सेस</string>
+
+    <string name="get_lifetime_access_for_a_one_time_fee_and_nsave_in_the_long_run">एक बार भुगतान करें और\nलाइफटाइम एक्सेस प्राप्त करें।</string>
+
+    <string name="lifetime">सदैव</string>
+
+    <string name="unlock_forever_pay_once_includes_all_features">हमेशा के लिए अनलॉक करें, एक बार भुगतान करें। सभी फीचर्स शामिल।</string>
+
+    <string name="limited_offer_90_off">सीमित ऑफर — 90% छूट</string>
+
+    <string name="subscription_will_auto_renew_cancel_anytime">सब्सक्रिप्शन स्वतः नवीनीकृत होगा। आप किसी भी समय रद्द कर सकते हैं।</string>
+
+    <string name="rs_399_00">Rs 399.00</string>
+
+    <string name="enable_notifications">सूचनाएँ सक्षम करें</string>
+    <string name="clear_all_notifications">सभी सूचनाएँ साफ करें</string>
+    <string name="setting">सेटिंग</string>
+
+    <string name="sleep_mode_helps_you_focus_by_pausing_multiple_apps_at_once_it_temporarily_stops_background_activity_and_notifications_until_you_reopen_those_apps_please_note_that_some_important_alerts_may_be_missed_during_this_time">
+स्लीप मोड आपको ध्यान केंद्रित करने में मदद करता है, एक साथ कई ऐप्स को रोककर। यह बैकग्राउंड गतिविधि और सूचनाओं को तब तक रोकता है जब तक आप ऐप्स को दोबारा न खोलें। ध्यान दें कि कुछ महत्वपूर्ण अलर्ट छूट सकते हैं।
+</string>
+
+    <string name="see_stoppable_apps">रोकने योग्य ऐप्स देखें</string>
+
+    <string name="click_on_button_to_check_internet_speed">इंटरनेट स्पीड जाँचने के लिए बटन दबाएँ</string>
+
+    <string name="unlock_even_more_cleaning_power">और भी अधिक सफाई शक्ति अनलॉक करें!</string>
+
+    <string name="take_your_cleaning_to_the_next_level">अपनी सफाई को अगले स्तर पर ले जाएँ</string>
+
+    <string name="remove_ads">विज्ञापन हटाएँ</string>
+    <string name="continue_with_free_version">फ्री वर्ज़न जारी रखें</string>
+
+    <string name="by_subscribing_you_agree_to_our_terms_of_service_and_privacy_policy">सब्सक्राइब करके आप हमारी सेवा की शर्तें और गोपनीयता नीति से सहमत हैं</string>
+
+    <string name="yearly_plan">वार्षिक प्लान</string>
+    <string name="monthly_plan">मासिक प्लान</string>
+
+    <string name="space_setting">स्पेस सेटिंग</string>
+
+    <string name="unlock_premium_access_nfor_free">प्रीमियम एक्सेस मुफ्त में अनलॉक करें!</string>
+
+    <string name="watch_an_ad_go_premium_enjoy_all_nfeatures_free_for_the_next_24_hours">एक विज्ञापन देखें और प्रीमियम पाएं! अगले 24 घंटे\nसभी फीचर्स मुफ्त में उपयोग करें।</string>
+
+    <string name="watch_ad_amp_unlock"><![CDATA[विज्ञापन देखें और अनलॉक करें]]></string>
+
+    <string name="_6_gb_total_used">कुल 6 GB उपयोग किया गया</string>
+
+    <string name="no_files_found">कोई फ़ाइल नहीं मिली</string>
+    <string name="free_up_space">जगह खाली करें</string>
+    <string name="no_unused_files_found">कोई अनुपयोगी फ़ाइल नहीं मिली</string>
+    <string name="app_manage">ऐप मैनेजर</string>
+    <string name="app_dairy">ऐप डायरी</string>
+    <string name="app_usage">ऐप्स यूसेज</string>
+    <string name="app_notification">नोटिफिकेशन क्लीनर</string>
+    <string name="similar_photos">मिलते-जुलते फोटो</string>
+    <string name="big_file">बिग फाइल क्लीनर</string>
+    <string name="empty_folder">खाली फोल्डर क्लीनर</string>
+    <string name="screenshot_cleaner">स्क्रीनशॉट क्लीनर</string>
+    <string name="life_time">लाइफ टाइम एक्सेस</string>
+    <string name="go_premium">गो प्रीमियम</string>
+    <string name="notificationss">नोटिफिकेशन</string>
+    <string name="rate_us">हमें रेट करें</string>
+    <string name="share">शेयर करें</string>
+    <string name="click_btn">इंटरनेट स्पीड चेक करने के लिए बटन पर क्लिक करें</string>
+    <string name="test_comp">टेस्ट पूरा हुआ - दोबारा टेस्ट करने के लिए टैप करें</string>
+    <string name="selecting_server">सबसे अच्छा सर्वर चुना जा रहा है</string>
+    <string name="selected_Server">सर्वर चुना गया - टेस्ट शुरू हो रहा है...</string>
+    <string name="testing_ping">पिंग टेस्टिंग</string>
+    <string name="testing_down">डाउनलोड टेस्टिंग</string>
+    <string name="testing_upload">अपलोड टेस्टिंग</string>
+    <string name="no_connection">कोई कनेक्शन नहीं</string>
+    <string name="whats_videos">WhatsApp वीडियो</string>
+    <string name="whats_audios">WhatsApp ऑडियो</string>
+    <string name="whats_image">WhatsApp इमेज</string>
+    <string name="whats_doc">WhatsApp Documents</string>
+    <string name="no_whatsapp">माफ़ करें, कोई WhatsApp डेटा मौजूद नहीं है</string>
+</resources>

@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone Cleaner ・Storage Cleaner</string>
+    <string name="unnecessary_data">不必要的数据</string>
+    <string name="hidden_caches">隐藏缓存</string>
+    <string name="files_to_review">待审核文件</string>
+    <string name="deep_clean">深度清理</string>
+    <string name="force_stop">强制停止</string>
+    <string name="uninstall">卸载</string>
+    <string name="sleep_mood">睡眠模式</string>
+    <string name="quick_clean">快速清理</string>
+    <string name="clean_guide">清理指南</string>
+    <string name="how_to_manually_cleanup">手动清理方法</string>
+    <string name="file_manager">文件管理器</string>
+    <string name="manage_your_files">管理您的文件</string>
+    <string name="app_manager">应用管理器</string>
+    <string name="remove_unused_apps">删除未使用的应用</string>
+    <string name="whatsapp_cleaner">WhatsApp清理</string>
+    <string name="quick_whatsapp_clean">快速清理WhatsApp</string>
+    <string name="unused_apps">未使用的应用</string>
+    <string name="clean_now">立即清理</string>
+    <string name="large_files">大文件</string>
+    <string name="similar_images">相似图片</string>
+    <string name="duplicate_images">重复图片</string>
+    <string name="free_up_to">释放空间至</string>
+    <string name="recommended">推荐</string>
+    <string name="home">首页</string>
+    <string name="tools">工具</string>
+    <string name="settings">设置</string>
+    <string name="phone_cleaner">手机清理 ・存储清理</string>
+    <string name="splash_description">欢迎使用手机清理 ・存储清理！\n为个性化体验并帮助您清理设备，应用会访问已安装的应用，提供智能节省空间建议并优化手机性能。</string>
+    <string name="terms_privacy_text">点击“开始”即表示您已阅读我们的服务条款和隐私政策。</string>
+    <string name="used_by_apps">被应用使用</string>
+    <string name="storage_used">已用存储</string>
+    <string name="installed">已安装</string>
+    <string name="system">系统</string>
+    <string name="drainers">高耗应用</string>
+    <string name="storage">存储</string>
+    <string name="data">数据</string>
+    <string name="key_usage">主要使用</string>
+    <string name="last_7_days">过去7天</string>
+    <string name="last_24_hours">过去24小时</string>
+    <string name="enum_times_opened">打开次数</string>
+    <string name="enum_screen_time">屏幕时间</string>
+    <string name="analyzing_apps">正在分析应用…</string>
+    <string name="terms_of_service">服务条款</string>
+    <string name="privacy_policy">隐私政策</string>
+    <string name="get_started">开始</string>
+    <string name="languages">语言</string>
+    <string name="continue_text">继续</string>
+    <string name="onboarding_title_1">释放空间</string>
+    <string name="onboarding_title_2">更快结果</string>
+    <string name="onboarding_title_3">智能压缩</string>
+    <string name="onboarding_title_4">快速性能测试</string>
+    <string name="onboarding_main_text_1">+40%</string>
+    <string name="onboarding_main_text_2">8小时</string>
+    <string name="onboarding_main_text_3">60%</string>
+    <string name="onboarding_main_text_4">40%</string>
+    <string name="onboarding_description_1">扩展空间，享受更多内容</string>
+    <string name="onboarding_description_2">节省清理时间，更畅快使用手机</string>
+    <string name="onboarding_description_3">无忧保存更多照片、视频和应用</string>
+    <string name="onboarding_description_4">一键了解真实网速</string>
+    <string name="permissions_missing">缺少3项权限</string>
+    <string name="permission_description">授予权限后，应用可帮助管理存储并保持手机流畅运行。</string>
+    <string name="all_files_access">访问所有文件</string>
+    <string name="usage_access">使用访问权限</string>
+    <string name="notifications">通知</string>
+    <string name="subscribe_now">立即订阅</string>
+    <string name="close">关闭</string>
+    <string name="videos">视频</string>
+    <string name="images">图片</string>
+    <string name="audio">音频</string>
+    <string name="documents">文档</string>
+    <string name="total_used">总使用量</string>
+    <string name="no_junk_data_found">未发现垃圾数据</string>
+    <string name="file_type">文件类型</string>
+    <string name="filter_by">筛选</string>
+    <string name="folders">文件夹</string>
+    <string name="sort_by">排序方式</string>
+    <string name="show_only">仅显示</string>
+    <string name="select_all">全选</string>
+    <string name="delete_selected">删除选中</string>
+    <string name="reset">重置</string>
+    <string name="apply">应用</string>
+    <string name="analyzing_media">正在分析媒体…</string>
+    <string name="empty_folders">空文件夹</string>
+    <string name="photo_compressor">照片压缩器</string>
+    <string name="compress_selected">压缩选中</string>
+    <string name="high">高</string>
+    <string name="medium">中</string>
+    <string name="low">低</string>
+    <string name="string_quick_scan_patent_details">%1$s/%2$s - %3$d/%4$d 项</string>
+    <string name="string_hidden_caches">隐藏缓存</string>
+    <string name="string_visible_caches">可见缓存</string>
+    <string name="temp_files">临时文件</string>
+    <string name="thumbnails">缩略图</string>
+    <string name="Key_cache">缓存</string>
+    <string name="installed_apks">已安装APK</string>
+    <string name="Key_trash">回收站</string>
+    <string name="downloads">下载</string>
+    <string name="large_old_files">大且旧的文件</string>
+    <string name="finish_cleaning">清理完成</string>
+    <string name="selected">已选</string>
+    <string name="need_to_review">需要审核</string>
+    <string name="allow_permission">允许权限</string>
+    <string name="press_back_again_to_exit">再次按返回退出</string>
+    <string name="loading_installed_apps">正在加载已安装应用…</string>
+    <string name="analyzing_usage">正在分析应用使用…</string>
+    <string name="preparing_insights">正在准备信息…</string>
+    <string name="loading_charts">正在加载图表…</string>
+    <string name="almost_done">即将完成…</string>
+    <string name="speed_test">速度测试</string>
+    <string name="run">运行中</string>
+    <string name="selecting_best_server">选择最佳服务器</string>
+    <string name="no_connect">无网络，请开启网络并重试</string>
+    <string name="ping">延迟</string>
+    <string name="download">下载</string>
+    <string name="upload">上传</string>
+    <string name="restart">重启</string>
+    <string name="sleep_mode">睡眠模式</string>
+    <string name="whatsapp_manager">WhatsApp 管理器</string>
+    <string name="make_space_for_what_you_love">为你喜欢的内容腾出空间</string>
+    <string name="deep_clean_helps_you_safely_find_and_delete_hidden_cache_files_so_your_device_stays_light_and_fast">深度清理可安全查找并删除隐藏缓存文件，使设备保持轻快快速。</string>
+    <string name="see_scan_result">查看扫描结果</string>
+    <string name="unused_files">未使用的文件</string>
+    <string name="clean_selected">清理选中</string>
+    <string name="cleaning_data">正在清理数据…</string>
+    <string name="error_data">加载文件出错，请重试。</string>
+    <string name="no_unused_file">未找到未使用的文件</string>
+    <string name="loading_data">正在加载数据…</string>
+    <string name="jitter">抖动</string>
+    <string name="provider">提供者</string>
+    <string name="server">服务器</string>
+    <string name="clean_like_a_pro_lifetime_access">像专业人士一样清理：终身访问</string>
+    <string name="get_lifetime_access_for_a_one_time_fee_and_nsave_in_the_long_run">一次付费即可获得终身访问，并长期节省。</string>
+    <string name="lifetime">终身</string>
+    <string name="unlock_forever_pay_once_includes_all_features">永久解锁，一次付费包含所有功能</string>
+    <string name="limited_offer_90_off">限时优惠 — 90% 折扣</string>
+    <string name="subscription_will_auto_renew_cancel_anytime">订阅会自动续费，可随时取消。</string>
+    <string name="rs_399_00">￥399.00</string>
+    <string name="enable_notifications">开启通知</string>
+    <string name="clear_all_notifications">清除所有通知</string>
+    <string name="setting">设置</string>
+    <string name="sleep_mode_helps_you_focus_by_pausing_multiple_apps_at_once_it_temporarily_stops_background_activity_and_notifications_until_you_reopen_those_apps_please_note_that_some_important_alerts_may_be_missed_during_this_time">睡眠模式可暂停多个应用帮助您专注。它会暂时停止后台活动和通知，直到您重新打开这些应用。请注意，期间可能会错过重要提醒。</string>
+    <string name="see_stoppable_apps">查看可暂停的应用</string>
+    <string name="click_on_button_to_check_internet_speed">点击按钮检查网络速度</string>
+    <string name="unlock_even_more_cleaning_power">解锁更多清理能力！</string>
+    <string name="take_your_cleaning_to_the_next_level">将清理提升到新高度</string>
+    <string name="remove_ads">移除广告</string>
+    <string name="continue_with_free_version">继续使用免费版本</string>
+    <string name="by_subscribing_you_agree_to_our_terms_of_service_and_privacy_policy">订阅即表示您同意我们的服务条款和隐私政策</string>
+    <string name="yearly_plan">年度计划</string>
+    <string name="monthly_plan">月度计划</string>
+    <string name="space_setting">空间设置</string>
+    <string name="unlock_premium_access_nfor_free">免费解锁高级访问权限！</string>
+    <string name="watch_an_ad_go_premium_enjoy_all_nfeatures_free_for_the_next_24_hours">观看广告，获得高级权限！未来24小时内免费使用全部功能。</string>
+    <string name="watch_ad_amp_unlock"><![CDATA[观看广告 & 解锁]]></string>
+    <string name="_6_gb_total_used">总计使用6GB</string>
+    <string name="no_files_found">未找到文件</string>
+    <string name="free_up_space">释放空间</string>
+    <string name="no_unused_files_found">未找到未使用的文件</string>
+    <string name="app_manage">应用管理器</string>
+
+    <string name="app_dairy">应用日记</string>
+
+    <string name="app_usage">应用使用情况</string>
+
+    <string name="app_notification">通知清理</string>
+
+    <string name="similar_photos">相似照片</string>
+
+    <string name="big_file">大文件清理</string>
+
+    <string name="empty_folder">空文件夹清理</string>
+
+    <string name="screenshot_cleaner">屏幕截图清理</string>
+
+    <string name="life_time">终身访问权限</string>
+
+    <string name="go_premium">升级至高级版</string>
+
+    <string name="notificationss">通知</string>
+
+    <string name="rate_us">给我们评分</string>
+
+    <string name="share">分享</string>
+    <string name="click_btn">点击按钮检查网速</string>
+
+    <string name="test_comp">测试完成 - 点击再次测试</string>
+
+    <string name="selecting_server">正在选择最佳服务器</string>
+
+    <string name="selected_Server">已选择服务器 - 开始测试...</string>
+
+    <string name="testing_ping">测试 Ping 值</string>
+
+    <string name="testing_down">测试下载</string>
+
+    <string name="testing_upload">测试上传</string>
+
+    <string name="no_connection">无连接</string>
+
+    <string name="whats_videos">WhatsApp 视频</string>
+
+    <string name="whats_audios">WhatsApp 音频</string>
+
+    <string name="whats_image">WhatsApp 图片</string>
+
+    <string name="whats_doc">WhatsApp 文档</string>
+
+    <string name="no_whatsapp">抱歉，没有 WhatsApp 数据</string>
+</resources>

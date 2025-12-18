@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/_5sdp"
+    app:cardBackgroundColor="@color/light_gray"
+    android:layout_marginVertical="@dimen/_5sdp"
+    app:strokeWidth="0dp"
+    app:cardCornerRadius="@dimen/_10sdp"
+    app:cardElevation="2dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/_5sdp">
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/cbSelect"
+            android:layout_width="@dimen/_30sdp"
+            android:layout_height="@dimen/_30sdp"
+            android:button="@drawable/checkbox_square_selector"
+            app:buttonTint="@null"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/ivFolderIcon"
+            android:layout_width="@dimen/_40sdp"
+            android:layout_height="@dimen/_40sdp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:src="@drawable/ic_folder_thumbnail"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvFolderName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:ellipsize="end"
+            android:textStyle="bold"
+            android:fontFamily="@font/roboto_medium"
+            android:maxLines="1"
+            android:text=""
+            android:textSize="@dimen/_14ssp"
+            app:layout_constraintEnd_toStartOf="@id/cbSelect"
+            app:layout_constraintStart_toEndOf="@+id/ivFolderIcon"
+            app:layout_constraintTop_toTopOf="@+id/ivFolderIcon" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvFolderPath"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_5sdp"
+            android:layout_marginTop="@dimen/_3sdp"
+            android:ellipsize="middle"
+            android:fontFamily="@font/roboto_regular"
+            android:maxLines="1"
+            app:layout_constraintEnd_toStartOf="@id/cbSelect"
+            android:text=""
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintStart_toEndOf="@+id/ivFolderIcon"
+            app:layout_constraintTop_toBottomOf="@+id/tvFolderName" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>
+

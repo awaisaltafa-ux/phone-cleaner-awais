@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone Cleaner ・Storage Cleaner</string>
+    <string name="unnecessary_data">بيانات غير ضرورية</string>
+    <string name="hidden_caches">الملفات المخفية</string>
+    <string name="files_to_review">ملفات للمراجعة</string>
+    <string name="deep_clean">تنظيف عميق</string>
+    <string name="force_stop">إيقاف إجباري</string>
+    <string name="uninstall">إلغاء التثبيت</string>
+    <string name="sleep_mood">وضع السكون</string>
+    <string name="quick_clean">تنظيف سريع</string>
+    <string name="clean_guide">دليل التنظيف</string>
+    <string name="how_to_manually_cleanup">كيفية التنظيف اليدوي</string>
+    <string name="file_manager">مدير الملفات</string>
+    <string name="manage_your_files">إدارة ملفاتك</string>
+    <string name="app_manager">مدير التطبيقات</string>
+    <string name="remove_unused_apps">إزالة التطبيقات غير المستخدمة</string>
+    <string name="whatsapp_cleaner">منظف WhatsApp</string>
+    <string name="quick_whatsapp_clean">تنظيف WhatsApp السريع</string>
+    <string name="unused_apps">تطبيقات غير مستخدمة</string>
+    <string name="clean_now">تنظيف الآن</string>
+    <string name="large_files">ملفات كبيرة</string>
+    <string name="similar_images">صور متشابهة</string>
+    <string name="duplicate_images">صور مكررة</string>
+    <string name="free_up_to">تحرير مساحة تصل إلى</string>
+    <string name="recommended">مُوصى به</string>
+    <string name="home">الرئيسية</string>
+    <string name="tools">الأدوات</string>
+    <string name="settings">الإعدادات</string>
+    <string name="phone_cleaner">منظف الهاتف ・منظف التخزين</string>
+    <string name="splash_description">
+مرحبًا بك في منظف الهاتف ・ منظف التخزين!\n
+لتخصيص تجربتك ومساعدتك في تنظيف جهازك، يمنحك التطبيق وصولًا للتطبيقات المثبتة لتقديم نصائح ذكية لتوفير المساحة وتحسين أداء هاتفك.
+</string>
+
+    <string name="terms_privacy_text">بالنقر على "ابدأ" فأنت تؤكد أنك قرأت شروط الخدمة وسياسة الخصوصية.</string>
+    <string name="used_by_apps">مستخدم بواسطة التطبيقات</string>
+    <string name="storage_used">المساحة المستخدمة</string>
+    <string name="installed">مثبّت</string>
+    <string name="system">النظام</string>
+    <string name="drainers">التطبيقات المستنزِفة</string>
+    <string name="storage">التخزين</string>
+    <string name="data">البيانات</string>
+    <string name="key_usage">استخدام أساسي</string>
+    <string name="last_7_days">آخر 7 أيام</string>
+    <string name="last_24_hours">آخر 24 ساعة</string>
+    <string name="enum_times_opened">عدد مرات الفتح</string>
+    <string name="enum_screen_time">مدة الاستخدام</string>
+    <string name="analyzing_apps">جارٍ تحليل التطبيقات…</string>
+
+    <string name="terms_of_service">شروط الخدمة</string>
+    <string name="privacy_policy">سياسة الخصوصية</string>
+    <string name="get_started">ابدأ</string>
+    <string name="languages">اللغات</string>
+    <string name="continue_text">متابعة</string>
+
+    <string name="onboarding_title_1">حرّر مساحة</string>
+    <string name="onboarding_title_2">نتائج أسرع</string>
+    <string name="onboarding_title_3">ضاغط ذكي</string>
+    <string name="onboarding_title_4">اختبار أداء سريع</string>
+
+    <string name="onboarding_main_text_1">+40%</string>
+    <string name="onboarding_main_text_2">8 ساعات</string>
+    <string name="onboarding_main_text_3">60%</string>
+    <string name="onboarding_main_text_4">40%</string>
+
+    <string name="onboarding_description_1">زِد المساحة واستمتع بمحتوى أكثر</string>
+    <string name="onboarding_description_2">وفّر وقتك في التنظيف واستمتع بهاتفك أكثر</string>
+    <string name="onboarding_description_3">احتفظ بالمزيد من الصور والفيديوهات والتطبيقات دون قلق</string>
+    <string name="onboarding_description_4">بنقرة واحدة تعرف سرعة الإنترنت الحقيقية</string>
+
+    <string name="permissions_missing">٣ أذونات مفقودة</string>
+    <string name="permission_description">السماح بالوصول يساعد التطبيق في إدارة التخزين وجعل هاتفك يعمل بسلاسة.</string>
+    <string name="all_files_access">الوصول إلى جميع الملفات</string>
+    <string name="usage_access">وصول الاستخدام</string>
+    <string name="notifications">الإشعارات</string>
+
+    <string name="subscribe_now">اشترك الآن</string>
+    <string name="close">إغلاق</string>
+
+    <string name="videos">الفيديوهات</string>
+    <string name="images">الصور</string>
+    <string name="audio">الصوتيات</string>
+    <string name="documents">المستندات</string>
+
+    <string name="total_used">إجمالي الاستخدام</string>
+    <string name="no_junk_data_found">لم يتم العثور على بيانات غير مهمة</string>
+
+    <string name="file_type">نوع الملف</string>
+    <string name="filter_by">تصفية حسب</string>
+    <string name="folders">المجلدات</string>
+    <string name="sort_by">الفرز حسب</string>
+    <string name="show_only">عرض فقط</string>
+    <string name="select_all">تحديد الكل</string>
+    <string name="delete_selected">حذف المحدد</string>
+    <string name="reset">إعادة ضبط</string>
+    <string name="apply">تطبيق</string>
+
+    <string name="analyzing_media">جارٍ تحليل الوسائط…</string>
+    <string name="empty_folders">مجلدات فارغة</string>
+    <string name="photo_compressor">ضاغط الصور</string>
+    <string name="compress_selected">ضغط المحدد</string>
+
+    <string name="high">عالي</string>
+    <string name="medium">متوسط</string>
+    <string name="low">منخفض</string>
+
+    <string name="string_quick_scan_patent_details">%1$s/%2$s - %3$d/%4$d عناصر</string>
+
+    <string name="string_hidden_caches">الكاش المخفي</string>
+    <string name="string_visible_caches">الكاش الظاهر</string>
+
+    <string name="temp_files">ملفات مؤقتة</string>
+    <string name="thumbnails">الصور المصغّرة</string>
+
+    <string name="Key_cache">الكاش</string>
+    <string name="installed_apks">ملفات APK المثبّتة</string>
+    <string name="Key_trash">المهملات</string>
+
+    <string name="downloads">التنزيلات</string>
+    <string name="large_old_files">ملفات كبيرة وقديمة</string>
+    <string name="finish_cleaning">إنهاء التنظيف</string>
+
+    <string name="selected">محدّد</string>
+    <string name="need_to_review">بحاجة لمراجعة</string>
+    <string name="allow_permission">السماح بالإذن</string>
+    <string name="press_back_again_to_exit">اضغط رجوع مرة أخرى للخروج</string>
+
+    <string name="loading_installed_apps">جارٍ تحميل التطبيقات المثبّتة…</string>
+    <string name="analyzing_usage">جارٍ تحليل الاستخدام…</string>
+    <string name="preparing_insights">جارٍ تجهيز التحليلات…</string>
+    <string name="loading_charts">جارٍ تحميل الرسوم البيانية…</string>
+    <string name="almost_done">اقتربنا من الانتهاء…</string>
+
+    <string name="speed_test">اختبار السرعة</string>
+    <string name="run">تشغيل</string>
+    <string name="selecting_best_server">جارٍ اختيار أفضل خادم</string>
+    <string name="no_connect">لا يوجد إنترنت، فعّل الإنترنت وحاول مرة أخرى</string>
+
+    <string name="ping">بنغ</string>
+    <string name="download">تحميل</string>
+    <string name="upload">رفع</string>
+    <string name="restart">إعادة تشغيل</string>
+
+    <string name="sleep_mode">وضع السكون</string>
+    <string name="whatsapp_manager">مدير WhatsApp</string>
+
+    <string name="make_space_for_what_you_love">اصنع مساحة لما تحبه</string>
+
+    <string name="deep_clean_helps_you_safely_find_and_delete_hidden_cache_files_so_your_device_stays_light_and_fast">
+يساعدك التنظيف العميق في العثور على ملفات الكاش المخفية وحذفها بأمان ليبقى جهازك خفيفًا وسريعًا.
+</string>
+
+    <string name="see_scan_result">عرض نتيجة الفحص</string>
+    <string name="unused_files">ملفات غير مستخدمة</string>
+    <string name="clean_selected">تنظيف المحدد</string>
+
+    <string name="cleaning_data">جارٍ تنظيف البيانات…</string>
+    <string name="error_data">حدث خطأ في تحميل الملفات. حاول مرة أخرى.</string>
+
+    <string name="no_unused_file">لا توجد ملفات غير مستخدمة</string>
+    <string name="loading_data">جارٍ تحميل البيانات…</string>
+
+    <string name="jitter">تذبذب</string>
+    <string name="provider">المزود</string>
+    <string name="server">الخادم</string>
+
+    <string name="clean_like_a_pro_lifetime_access">نظّف مثل المحترفين: وصول مدى الحياة</string>
+    <string name="get_lifetime_access_for_a_one_time_fee_and_nsave_in_the_long_run">
+احصل على وصول مدى الحياة مقابل رسوم لمرة واحدة ووفّر على المدى الطويل.
+</string>
+
+    <string name="lifetime">مدى الحياة</string>
+    <string name="unlock_forever_pay_once_includes_all_features">افتح جميع الميزات للأبد بدفع مرة واحدة فقط</string>
+
+    <string name="limited_offer_90_off">عرض محدود — خصم 90%</string>
+    <string name="subscription_will_auto_renew_cancel_anytime">يتم تجديد الاشتراك تلقائيًا. يمكنك الإلغاء في أي وقت.</string>
+
+    <string name="rs_399_00">399.00 ر.س</string>
+
+    <string name="enable_notifications">تفعيل الإشعارات</string>
+    <string name="clear_all_notifications">مسح جميع الإشعارات</string>
+
+    <string name="setting">الإعداد</string>
+
+    <string name="sleep_mode_helps_you_focus_by_pausing_multiple_apps_at_once_it_temporarily_stops_background_activity_and_notifications_until_you_reopen_those_apps_please_note_that_some_important_alerts_may_be_missed_during_this_time">
+يساعدك وضع السكون على التركيز من خلال إيقاف عدة تطبيقات دفعة واحدة.
+يوقف النشاط في الخلفية والإشعارات مؤقتًا حتى تفتح التطبيقات مجددًا.
+يرجى ملاحظة أن بعض التنبيهات المهمة قد لا تظهر خلال هذا الوقت.
+</string>
+
+    <string name="see_stoppable_apps">عرض التطبيقات القابلة للإيقاف</string>
+
+    <string name="click_on_button_to_check_internet_speed">اضغط على الزر لفحص سرعة الإنترنت</string>
+
+    <string name="unlock_even_more_cleaning_power">افتح قوة تنظيف أكبر!</string>
+    <string name="take_your_cleaning_to_the_next_level">ارتقِ بعملية التنظيف للمستوى التالي</string>
+
+    <string name="remove_ads">إزالة الإعلانات</string>
+    <string name="continue_with_free_version">الاستمرار بنسخة مجانية</string>
+
+    <string name="by_subscribing_you_agree_to_our_terms_of_service_and_privacy_policy">
+بالاشتراك، أنت توافق على شروط الخدمة وسياسة الخصوصية
+</string>
+
+    <string name="yearly_plan">الخطة السنوية</string>
+    <string name="monthly_plan">الخطة الشهرية</string>
+
+    <string name="space_setting">إعدادات المساحة</string>
+
+    <string name="unlock_premium_access_nfor_free">افتح الميزات المميزة\nمجانًا!</string>
+
+    <string name="watch_an_ad_go_premium_enjoy_all_nfeatures_free_for_the_next_24_hours">
+شاهد إعلانًا واحصل على الميزات المميزة مجانًا\nلمدة 24 ساعة.
+</string>
+    <string name="watch_ad_amp_unlock"><![CDATA[شاهد إعلان وافتح]]></string>
+    <string name="_6_gb_total_used">6 جيجابايت مستخدمة</string>
+    <string name="no_files_found">لا توجد ملفات</string>
+    <string name="free_up_space">تحرير مساحة</string>
+    <string name="no_unused_files_found">لم يتم العثور على ملفات غير مستخدمة</string>
+    <string name="app_manage">مدير التطبيقات</string>
+    <string name="app_dairy">مفكرة التطبيقات</string>
+    <string name="app_usage">استخدام التطبيقات</string>
+    <string name="app_notification">منظف الإشعارات</string>
+    <string name="similar_photos">صور مشابهة</string>
+    <string name="big_file">منظف الملفات الكبيرة</string>
+    <string name="empty_folder">منظف المجلدات الفارغة</string>
+    <string name="screenshot_cleaner">منظف لقطات الشاشة</string>
+    <string name="life_time">وصول مدى الحياة</string>
+    <string name="go_premium">اشترك بريميوم</string>
+    <string name="notificationss">إشعارات</string>
+    <string name="rate_us">قيّمنا</string>
+    <string name="share">شارك</string>
+    <string name="click_btn">انقر على الزر للتحقق من سرعة الإنترنت</string>
+    <string name="test_comp">اكتمل الاختبار - انقر لإعادة الاختبار</string>
+    <string name="selecting_server">جارٍ اختيار أفضل خادم</string>
+    <string name="selected_Server">تم اختيار الخادم - بدء الاختبار...</string>
+    <string name="testing_ping">جارٍ اختبار Ping</string>
+    <string name="testing_down">جارٍ اختبار التنزيل</string>
+    <string name="testing_upload">جارٍ اختبار التحميل</string>
+    <string name="no_connection">لا يوجد اتصال</string>
+    <string name="whats_videos">فيديوهات واتساب</string>
+    <string name="whats_audios">صوتيات واتساب</string>
+    <string name="whats_image">صور واتساب</string>
+    <string name="whats_doc">مستندات واتساب</string>
+    <string name="no_whatsapp">عذراً، لا توجد بيانات واتساب</string>
+</resources>
